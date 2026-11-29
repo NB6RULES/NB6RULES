@@ -58,7 +58,9 @@ copy /y "!SHARE!\node_start.bat" C:\aero2d_node\node_start.bat >nul
 echo.
 choice /m "Pause Windows Updates on this PC until 20 Dec (stops update restarts killing runs; asks for admin)"
 if errorlevel 2 goto noupd
-copy /y "!SHARE!\no_updates.ps1" C:\aero2d_node\no_updates.ps1 >nul
+copy /y "!SHARE!\no_updates.ps1" C:\aero2d_node\no_updates.ps1 >nul 2>nul
+if not exist C:\aero2d_node\no_updates.ps1 powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls12'; Invoke-WebRequest -UseBasicParsing https://nadecbiju.me/aero/no_updates.ps1 -OutFile C:\aero2d_node\no_updates.ps1"
+if not exist C:\aero2d_node\no_updates.ps1 (echo Could not get no_updates.ps1 - skipping the update pause. & goto noupd)
 powershell -NoProfile -ep bypass -f C:\aero2d_node\no_updates.ps1
 :noupd
 echo.
