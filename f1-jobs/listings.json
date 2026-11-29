@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-29T01:18:45.876Z",
+ "syncedAt": "2026-11-29T16:59:50.824Z",
  "listings": [
   {
    "role": "AI Engineering Student Placement",
@@ -55,6 +55,30 @@
    "status": "Closed",
    "closes": "2026-09-19",
    "location": "Enstone"
+  },
+  {
+   "role": "Advanced Analysis Placement 2027/2028",
+   "team": "AP Racing",
+   "url": "https://careers.apracing.com/vacancies",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "start": "July 2027",
+   "checked": "2026-11-29",
+   "note": "Seen in search results only; link is the vacancies list page, and the part of it that loaded did not show this role.",
+   "series": "Motorsport (series not stated)",
+   "country": "UK"
+  },
+  {
+   "role": "Mechatronics Placement 2027/2028",
+   "team": "AP Racing",
+   "url": "https://careers.apracing.com/vacancies/mechatronics-placement-2027-2028",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "eligibility": "Undergraduates with at least two years completed, on track for 2:1. Legal right to work in the UK required.",
+   "checked": "2026-11-29",
+   "note": "Seen in search results only; advert page returned an error. 13-month placement.",
+   "series": "Motorsport (series not stated)",
+   "country": "UK"
   },
   {
    "role": "Aerodynamics Student Placements",
@@ -249,6 +273,32 @@
    "country": "United States"
   },
   {
+   "role": "2027 Summer Intern - IndyCar Race Strategy & Analytics",
+   "team": "General Motors",
+   "url": "https://zapply.jobs/jobs/0fa00708-78b5-41b3-9c73-80c0a5f1ed23/",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "start": "24 May or 14 June 2027",
+   "checked": "2026-11-29",
+   "note": "Job-board copy seen in search results only; eligibility not checked.",
+   "series": "IndyCar",
+   "country": "United States"
+  },
+  {
+   "role": "2027 Summer Intern - IndyCar Trackside Engineering",
+   "team": "General Motors",
+   "url": "https://zapply.jobs/jobs/90c82456-26d2-421c-ac65-538e11437043/",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Concord, North Carolina (Charlotte Technical Center)",
+   "start": "24 May or 14 June 2027",
+   "eligibility": "Bachelor's students graduating between December 2027 and June 2029.",
+   "checked": "2026-11-29",
+   "note": "Job-board copy seen in search results only. Machu appears not to meet the graduation-window rule.",
+   "series": "IndyCar",
+   "country": "United States"
+  },
+  {
    "role": "Graduate Engineers",
    "url": "https://www.motorsportjobs.com/en/job/graduate-engineers-4",
    "type": "Graduate role",
@@ -275,6 +325,32 @@
    "status": "Open",
    "location": "Banbury",
    "note": "Not an engineering role."
+  },
+  {
+   "role": "Design Engineering Intern (Spring/Summer 2027)",
+   "team": "Hendrick Motorsports",
+   "url": "https://hendrick.wd5.myworkdayjobs.com/en-US/HMSCareers/job/Design-Engineering-Intern--Spring-Summer-2027-_R-80377",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Charlotte, North Carolina",
+   "start": "Spring 2027",
+   "eligibility": "Full-time student at a four-year university; minimum GPA applies.",
+   "checked": "2026-11-29",
+   "note": "Seen in search results only. 6-9 month assignment.",
+   "series": "NASCAR",
+   "country": "United States"
+  },
+  {
+   "role": "MEGA Program 2026 (race car internship pathway)",
+   "team": "Indian Motorsports Academy",
+   "url": "https://indianmotorsportsacademy.com/mega2026",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "eligibility": "Age 17+; engineering students, graduates and working professionals.",
+   "checked": "2026-11-29",
+   "note": "Training programme with internship (Indian F4, Indian Racing League), not a job. Seen in search results only; fees and dates not checked.",
+   "series": "Indian motorsport",
+   "country": "India"
   },
   {
    "role": "IT Operations Intern, 2027 Season",
@@ -360,7 +436,8 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Woking",
-   "note": "Seen on a job board; not checked on McLaren's own site."
+   "checked": "2026-11-29",
+   "note": "Seen on a job board. 29 Nov: not among the open positions on McLaren's careers page."
   },
   {
    "role": "Engineering Graduate Programme 2027",
@@ -396,6 +473,16 @@
    "note": "Listed on the McLaren careers page; no closing date shown. The link is the careers home page, not a direct advert."
   },
   {
+   "role": "Trainee Race Logistics Coordinator",
+   "team": "McLaren",
+   "url": "https://racingcareers.mclaren.com/",
+   "type": "Junior / early career",
+   "status": "Open",
+   "location": "Woking",
+   "checked": "2026-11-29",
+   "note": "Not an engineering role. Listed on McLaren careers page; link is the careers home page, not a direct advert. No closing date shown."
+  },
+  {
    "role": "Car Build Industrial Placement",
    "team": "Mercedes F1",
    "url": "https://www.mercedesamgf1.com/careers/vacancies/777",
@@ -405,7 +492,7 @@
    "start": "End of June 2027",
    "eligibility": "Needs at least one year of course left from the start date; right to work.",
    "checked": "2026-11-29",
-   "note": "No closing date shown."
+   "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list."
   },
   {
    "role": "Commercial Strategy Industrial Placement",
@@ -415,6 +502,7 @@
    "status": "Open",
    "closes": "2026-12-08",
    "location": "Brackley",
+   "checked": "2026-11-29",
    "note": "Not an engineering role. Students."
   },
   {
@@ -425,6 +513,7 @@
    "status": "Open",
    "closes": "2026-12-08",
    "location": "Brackley",
+   "checked": "2026-11-29",
    "note": "Not an engineering role. Students."
   },
   {
@@ -455,7 +544,7 @@
    "status": "Unconfirmed",
    "location": "Brackley",
    "start": "Immediate joiners or 2027 finishers",
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "note": "On the team's graduate page, no closing date shown. The apply link on that page could not be opened to confirm it is live: https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=822&company=MBGPProd"
   },
   {
@@ -463,12 +552,12 @@
    "team": "Mercedes F1",
    "url": "https://www.mercedesamgf1.com/careers/vacancies/860",
    "type": "Graduate role",
-   "status": "Open",
+   "status": "Unconfirmed",
    "location": "Brackley",
    "start": "Immediate joiners or 2027 finishers",
    "eligibility": "Right-to-work requirements apply; any visa sponsorship follows Home Office rules. Mechanical engineering degree, 2:1 or similar.",
    "checked": "2026-11-29",
-   "note": "Non-F1 project work at the team. No closing date shown."
+   "note": "Non-F1 project work at the team. No closing date shown. 29 Nov: not on either page of the official vacancies list."
   },
   {
    "role": "Graphic Design Industrial Placement",
@@ -478,6 +567,7 @@
    "status": "Open",
    "closes": "2026-12-08",
    "location": "Brackley",
+   "checked": "2026-11-29",
    "note": "Not an engineering role. Students."
   },
   {
@@ -488,6 +578,7 @@
    "status": "Open",
    "closes": "2026-12-08",
    "location": "Brackley",
+   "checked": "2026-11-29",
    "note": "Not an engineering role. Students."
   },
   {
@@ -498,6 +589,7 @@
    "status": "Open",
    "closes": "2026-12-08",
    "location": "Brackley",
+   "checked": "2026-11-29",
    "note": "Not an engineering role. Students."
   },
   {
@@ -521,7 +613,7 @@
    "start": "End of June 2027",
    "eligibility": "Needs a year of study remaining after the placement; right to work.",
    "checked": "2026-11-29",
-   "note": "No closing date shown."
+   "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list."
   },
   {
    "role": "Vehicle Performance Industrial Placements",
@@ -533,7 +625,7 @@
    "start": "End of June 2027",
    "eligibility": "Needs at least one year of course left from the start date; UK right to work.",
    "checked": "2026-11-29",
-   "note": "No closing date shown."
+   "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list."
   },
   {
    "role": "Accelerating Women in Engineering Programme",
@@ -544,6 +636,18 @@
    "location": "Brixworth",
    "start": "September 2027",
    "note": "Programme aimed at women in engineering; graduate and placement routes. No closing date seen; workshop day 11 December."
+  },
+  {
+   "role": "Automation Graduate",
+   "team": "Mercedes HPP",
+   "url": "https://careersmanager.pageuppeople.com/920/cw/en/job/498334/automation-graduate",
+   "type": "Graduate scheme",
+   "status": "Unconfirmed",
+   "location": "Brixworth",
+   "start": "September 2027",
+   "eligibility": "BEng in a relevant engineering degree, on track for 2:1 or above. No visa wording seen.",
+   "checked": "2026-11-29",
+   "note": "Details from https://formulacareers.com/job/automation-graduate-4/ ; official apply link not opened. No closing date shown. Assessment centre February 2027. £33,000."
   },
   {
    "role": "Electronics Engineering Placement 2027",
@@ -635,8 +739,9 @@
    "url": "https://careers.nascar.com/nascar-internships/",
    "type": "Placement / internship",
    "status": "Unconfirmed",
+   "start": "26 May 2027",
    "eligibility": "US work eligibility needed; no temporary visas.",
-   "note": "Page does not say whether 2027 applications are open.",
+   "note": "Search copy of the official page says summer 2027 applications are expected to open in early December 2026. Program 26 May to 30 July 2027.",
    "series": "NASCAR",
    "country": "United States"
   },
@@ -764,6 +869,18 @@
    "note": "Seen in search results only; page not checked.",
    "series": "Endurance / rally",
    "country": "Germany"
+  },
+  {
+   "role": "2027 Summer Internship (TRD)",
+   "team": "Toyota Racing Development",
+   "url": "https://fluidjobs.com/jobs/730253759-2027-summer-internship",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "start": "Summer 2027",
+   "checked": "2026-11-29",
+   "note": "Job-board copy seen in search results only. 12 weeks.",
+   "series": "Motorsport (series not stated)",
+   "country": "United States"
   },
   {
    "role": "2027 Graduate and Placement Programmes",
