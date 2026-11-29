@@ -56,6 +56,12 @@ echo !MAIN!> C:\aero2d_node\main.txt
 copy /y "!SHARE!\node_start.bat" "%USERPROFILE%\Desktop\aero2d_node_start.bat" >nul
 copy /y "!SHARE!\node_start.bat" C:\aero2d_node\node_start.bat >nul
 echo.
+choice /m "Pause Windows Updates on this PC until 20 Dec (stops update restarts killing runs; asks for admin)"
+if errorlevel 2 goto noupd
+copy /y "!SHARE!\no_updates.ps1" C:\aero2d_node\no_updates.ps1 >nul
+powershell -NoProfile -ep bypass -f C:\aero2d_node\no_updates.ps1
+:noupd
+echo.
 choice /m "Start the workers automatically whenever someone logs in to this PC"
 if errorlevel 2 goto nostartup
 copy /y C:\aero2d_node\node_start.bat "%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup\aero2d_node_start.bat" >nul
