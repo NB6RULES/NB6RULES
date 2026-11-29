@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#121317">
+<meta name="theme-color" content="#101114">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="F1 Jobs">
@@ -12,170 +12,244 @@
 <title>F1 Jobs | Nadec Biju</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Formula 1 and other motorsport graduate, early-career and placement roles with colour-coded deadlines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* Phone first: one column, thumb-sized targets. Wider screens only get a second column. Colours follow the ConeSetter app theme. */
-:root {
-  --accent:#FF6B12; --accent-deep:#ED2938; --surface:#1B1C21; --surface-high:#26282E; --stroke:rgba(255,255,255,.08);
-  --ink:#F5F6F8; --muted:#9A9DA6; --row-muted:#DDE0E6;
-  --green:#12492F; --yellow:#665200; --orange:#8A3D00; --red:#5E1B22; --grey:#2B2E36;
-  color-scheme:dark;
+:root{
+  --bg:#101114; --panel:#15161a; --field:#18191d; --hover:#1a1b20; --line:#1f2025; --stroke:#26272d;
+  --ink:#ececef; --ink2:#c9cbd2; --muted:#8a8c95; --faint:#62646d;
+  --green:oklch(.8 .12 155); --yellow:oklch(.8 .12 92); --orange:oklch(.8 .12 52); --red:oklch(.8 .12 22); --grey:oklch(.72 .005 270);
+  --pad:clamp(16px,4vw,48px); color-scheme:dark;
 }
-* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-html { -webkit-text-size-adjust:100%; background:#08080A; }
-body { margin:0; min-height:100vh; color:var(--ink); background:linear-gradient(#121317,#08080A) fixed; font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
-.wrap { max-width:1000px; margin:0 auto; padding-top:calc(16px + env(safe-area-inset-top,0px)); padding-bottom:calc(32px + env(safe-area-inset-bottom,0px)); padding-left:max(14px,env(safe-area-inset-left,0px)); padding-right:max(14px,env(safe-area-inset-right,0px)); }
-h1 { margin:0; font-size:2.1rem; font-weight:800; letter-spacing:-.02em; }
-h1 span { background:linear-gradient(135deg,var(--accent),var(--accent-deep)); -webkit-background-clip:text; background-clip:text; color:transparent; }
-.synced { margin:2px 0 0; color:var(--muted); font-size:.82rem; }
-.tiles { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:14px; }
-.tile { background:var(--surface); border:1px solid var(--stroke); border-radius:20px; padding:12px; }
-.n { font-size:1.8rem; font-weight:800; line-height:1.1; font-variant-numeric:tabular-nums; color:var(--accent); }
-.l { font-size:.68rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
-.bar { position:sticky; top:0; z-index:2; margin:10px -14px 0; padding:calc(8px + env(safe-area-inset-top,0px)) 14px 8px; background:rgba(16,17,21,.94); }
-.filters { display:flex; gap:6px; }
-.filters button { flex:1 1 auto; min-height:46px; padding:0 6px; border:1px solid var(--stroke); border-radius:999px; background:var(--surface-high); color:var(--ink); font:600 .86rem/1 inherit; font-family:inherit; cursor:pointer; touch-action:manipulation; }
-.filters button[aria-pressed="true"] { border-color:transparent; background:linear-gradient(135deg,var(--accent),var(--accent-deep)); }
-.tabs { display:flex; gap:6px; margin-top:12px; }
-.tabs[hidden] { display:none; }
-.tabs button { flex:1; min-height:46px; border:1px solid var(--stroke); border-radius:14px; background:var(--surface); color:var(--ink); font:700 .95rem/1 inherit; font-family:inherit; cursor:pointer; touch-action:manipulation; }
-.tabs button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); background:var(--surface-high); }
-@media (min-width:760px) { .tabs { max-width:460px; } }
-:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
-ul { list-style:none; margin:4px 0 0; padding:0; display:grid; grid-template-columns:minmax(0,1fr); gap:10px; }
-.row { display:flex; flex-direction:column; gap:8px; min-width:0; padding:14px; border-radius:20px; border:1px solid var(--stroke); }
-.green { background:var(--green); } .yellow { background:var(--yellow); } .orange { background:var(--orange); } .red { background:var(--red); } .grey { background:var(--grey); }
-.top { display:flex; justify-content:space-between; gap:10px; font-size:.72rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
-.top span:last-child { text-align:right; white-space:nowrap; }
-.role { margin:0; font-size:1.1rem; line-height:1.28; font-weight:700; }
-.facts { display:flex; flex-wrap:wrap; gap:2px 12px; font-size:.86rem; color:var(--row-muted); }
-.date { font-size:.9rem; font-weight:600; font-variant-numeric:tabular-nums; }
-details { font-size:.86rem; color:var(--row-muted); overflow-wrap:anywhere; }
-summary { min-height:32px; display:flex; align-items:center; cursor:pointer; font-weight:600; }
-details p { margin:4px 0; }
-.go { display:flex; align-items:center; justify-content:center; min-height:48px; margin-top:auto; border-radius:14px; background:rgba(255,255,255,.94); color:#111216; font-weight:700; text-decoration:none; }
-.msg { padding:20px 14px; border:1px dashed var(--stroke); border-radius:20px; color:var(--muted); }
-footer { margin-top:20px; font-size:.82rem; color:var(--muted); }
-@media (min-width:760px) { ul { grid-template-columns:repeat(2,minmax(0,1fr)); } .filters { max-width:460px; } }
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;min-height:100vh;color:var(--ink);background:var(--bg);font:15px/1.45 Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink2);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:calc(env(safe-area-inset-top,0px)) max(var(--pad),env(safe-area-inset-right,0px)) calc(64px + env(safe-area-inset-bottom,0px)) max(var(--pad),env(safe-area-inset-left,0px))}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:clamp(20px,4vw,40px) 0 clamp(18px,3vw,28px)}
+h1{margin:0;font-size:clamp(22px,3vw,30px);font-weight:600;letter-spacing:-.02em}
+.sub{font-size:14px;color:var(--muted);margin-top:4px}
+.seg{display:flex;gap:2px;background:var(--field);border-radius:999px;padding:3px}
+.seg[hidden]{display:none}
+.seg button{border:0;cursor:pointer;font-size:13px;font-weight:500;padding:7px 13px;border-radius:999px;white-space:nowrap;background:transparent;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:#2a2b31;color:#fff}
+.switches{display:flex;gap:8px;flex-wrap:wrap}
+.controls{display:flex;flex-direction:column;gap:14px;margin-bottom:20px}
+.search{display:flex;gap:10px;flex-wrap:wrap}
+.search input{flex:1 1 240px;min-width:0;background:var(--field);border:1px solid transparent;border-radius:10px;padding:11px 14px;font-size:15px;outline:none}
+.search input:focus{border-color:#3a3c44}
+.search input::placeholder{color:var(--faint)}
+.search select{flex:none;background:var(--field);border:0;border-radius:10px;padding:11px 12px;color:var(--ink2);font-size:14px;cursor:pointer}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1 * var(--pad));padding:0 var(--pad)}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;display:flex;align-items:center;gap:8px;border:1px solid var(--stroke);cursor:pointer;font-size:13px;font-weight:500;padding:7px 12px;border-radius:999px;background:transparent;color:var(--ink2);white-space:nowrap}
+.chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chips .c{font-family:"Geist Mono",monospace;font-size:11px;color:var(--faint)}
+.chips button[aria-pressed="true"] .c{color:#55575f}
+.dot{width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+.chips .dot{background:var(--d,transparent)}
+.list{background:var(--panel);border-radius:14px;overflow:hidden}
+.head,.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
+.head{display:none}
+.row{padding:16px;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.row:hover{background:var(--hover)}
+.row.closed{opacity:.5}
+.role{font-size:15px;font-weight:500;line-height:1.35;text-wrap:pretty}
+.meta{font-size:13px;color:var(--muted);margin-top:3px}
+.team,.loc,.arrow,.date{display:none}
+.dl{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:500;padding:4px 9px;border-radius:999px;white-space:nowrap;color:var(--k);background:color-mix(in oklch,var(--k) 13%,transparent)}
+.pill .dot{width:6px;height:6px}
+.date{font-family:"Geist Mono",monospace;font-size:11px;color:var(--faint);padding-left:2px}
+details{margin-top:6px;font-size:13px;color:var(--muted)}
+summary{cursor:pointer;color:var(--faint);font-size:12px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:" +"}
+details[open] summary::after{content:" −"}
+details p{margin:4px 0 0;max-width:68ch;overflow-wrap:anywhere}
+.msg{padding:56px 20px;text-align:center;color:var(--muted);font-size:14px}
+.long{display:none}
+footer{font-size:12px;color:var(--faint);margin:18px 2px 0;line-height:1.6}
+@media (min-width:820px){
+  .head,.row{grid-template-columns:minmax(0,2.2fr) minmax(0,1.2fr) minmax(0,1fr) 150px 40px;gap:20px}
+  .head{display:grid;padding:12px 22px;font-size:12px;color:var(--faint);border-bottom:1px solid var(--line)}
+  .row{padding:18px 22px;border-top:1px solid var(--line)}
+  .row:nth-child(2){border-top:0}
+  .team{display:block;font-size:14px;color:var(--ink2)}
+  .loc{display:block;font-size:14px;color:var(--muted)}
+  .arrow{display:block;justify-self:end;color:var(--faint);font-size:18px}
+  .row:hover .arrow{color:var(--ink)}
+  .dl{align-items:flex-start}
+  .date{display:block}
+  .short{display:none}.long{display:inline}
+  .m-only{display:none}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>F1 <span>Jobs</span></h1>
-    <p class="synced" id="synced">Loading…</p>
-  </header>
-  <div class="tabs" role="group" aria-label="Which motorsport">
-    <button type="button" data-tab="f1" aria-pressed="true">F1</button>
-    <button type="button" data-tab="other" aria-pressed="false">Other motorsport</button>
-  </div>
-  <div class="tabs" id="regions" role="group" aria-label="Where" hidden>
-    <button type="button" data-region="uk" aria-pressed="true">UK</button>
-    <button type="button" data-region="world" aria-pressed="false">Worldwide</button>
-  </div>
-  <section class="tiles" aria-label="Summary">
-    <div class="tile"><div class="n" id="n-open">–</div><div class="l">Open</div></div>
-    <div class="tile"><div class="n" id="n-soon">–</div><div class="l">Within 7 days</div></div>
-    <div class="tile"><div class="n" id="n-unc">–</div><div class="l">Unsure</div></div>
-  </section>
-  <div class="bar">
-    <div class="filters" role="group" aria-label="Filter roles">
-      <button type="button" data-f="all" aria-pressed="true">All</button>
-      <button type="button" data-f="0" aria-pressed="false">Open</button>
-      <button type="button" data-f="1" aria-pressed="false">Unsure</button>
-      <button type="button" data-f="2" aria-pressed="false">Closed</button>
+    <div>
+      <h1>F1 Jobs</h1>
+      <div class="sub" id="sub">Loading…</div>
     </div>
+    <div class="switches">
+      <div class="seg" role="group" aria-label="Which motorsport">
+        <button type="button" data-tab="f1" aria-pressed="true">F1</button>
+        <button type="button" data-tab="other" aria-pressed="false"><span class="long">Other motorsport</span><span class="short">Other</span></button>
+      </div>
+      <div class="seg" id="regions" role="group" aria-label="Where" hidden>
+        <button type="button" data-region="uk" aria-pressed="true">UK</button>
+        <button type="button" data-region="world" aria-pressed="false">Worldwide</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="search">
+      <input id="q" type="search" placeholder="Search roles, teams, places" autocomplete="off">
+      <select id="sort" aria-label="Sort">
+        <option value="soonest">Closing soonest</option>
+        <option value="latest">Closing latest</option>
+        <option value="team">Team A–Z</option>
+      </select>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by deadline"></div>
   </div>
-  <ul id="list"><li class="msg">Loading roles…</li></ul>
-  <footer>Green: open. Yellow: 4–5 days left. Orange: 3 days or less. Red: closed. Grey: not confirmed open. Check each deadline on the posting before you apply.</footer>
+
+  <div class="list" id="list">
+    <div class="head"><span>Role</span><span>Team</span><span>Location</span><span>Deadline</span><span></span></div>
+    <div class="msg">Loading roles…</div>
+  </div>
+  <footer id="foot">Always confirm the deadline on the posting before applying.</footer>
 </div>
 <script>
 (function () {
-  var rows = null, synced = null, filter = "all", tab = "f1", region = "uk";
-  function inView(r) { return tab === "f1" ? !r.series : !!r.series && (region === "world" || r.country === "UK"); }
+  var rows = null, synced = null, filter = "open", tab = "f1", region = "uk", query = "", sort = "soonest";
+  var FILTERS = [
+    ["open", "Open", "var(--green)"], ["d3", "≤ 3 days", "var(--orange)"], ["d5", "≤ 5 days", "var(--yellow)"],
+    ["closed", "Closed", "var(--red)"], ["unsure", "Unsure", "var(--grey)"], ["all", "All", ""]
+  ];
   var $ = function (id) { return document.getElementById(id); };
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function londonDay(d) { return new Intl.DateTimeFormat("en-CA", { timeZone:"Europe/London", year:"numeric", month:"2-digit", day:"2-digit" }).format(d); }
   function dayNum(s) { return Math.round(Date.parse(s + "T00:00:00Z") / 86400000); }
-  function fmtDay(s) { return new Date(s + "T12:00:00Z").toLocaleDateString("en-GB", { day:"numeric", month:"short", year:"numeric", timeZone:"Europe/London" }); }
+  function fmtDay(s, y) { var o = { day:"numeric", month:"short", timeZone:"Europe/London" }; if (y) o.year = "numeric"; return new Date(s + "T12:00:00Z").toLocaleDateString("en-GB", o); }
   function fmtTime(d) { return d.toLocaleTimeString("en-GB", { hour:"2-digit", minute:"2-digit", timeZone:"Europe/London" }); }
+  function inView(r) { return tab === "f1" ? !r.series : !!r.series && (region === "world" || r.country === "UK"); }
 
   function describe(r) {
     var now = new Date(), exact = r.exact ? new Date(r.exact) : null;
     if (exact && londonDay(exact) !== r.closes) exact = null;
     var days = r.closes ? dayNum(r.closes) - dayNum(londonDay(now)) : null;
     var o = { r:r, days:days, exact:exact };
-    if (r.status === "Closed" || (days != null && days < 0) || (exact && exact <= now)) { o.group = 2; o.colour = "red"; o.label = "Closed"; }
-    else if (r.status !== "Open") { o.group = 1; o.colour = "grey"; o.label = "Unconfirmed"; }
+    if (r.status === "Closed" || (days != null && days < 0) || (exact && exact <= now)) { o.group = 2; o.k = "var(--red)"; o.long = o.short = "Closed"; }
+    else if (r.status !== "Open") { o.group = 1; o.k = "var(--grey)"; o.long = o.short = "Unsure"; }
     else {
       o.group = 0;
-      o.colour = days == null || days > 5 ? "green" : days > 3 ? "yellow" : "orange";
-      o.label = days == null ? "Open" : days === 0 ? "Closes today" : days === 1 ? "1 day left" : days + " days left";
+      o.k = days == null || days > 5 ? "var(--green)" : days > 3 ? "var(--yellow)" : "var(--orange)";
+      o.long = days == null ? "Open" : days === 0 ? "Closes today" : days === 1 ? "1 day left" : days + " days left";
+      o.short = days == null ? "Open" : days === 0 ? "Today" : days + "d";
     }
-    o.key = days != null ? days : (o.group === 2 ? -9999 : 9999);
     return o;
   }
+  function match(key, o) {
+    if (key === "all") return true;
+    if (key === "open") return o.group === 0;
+    if (key === "closed") return o.group === 2;
+    if (key === "unsure") return o.group === 1;
+    if (key === "d3") return o.group === 0 && o.days != null && o.days <= 3;
+    if (key === "d5") return o.group === 0 && o.days != null && o.days <= 5;
+  }
 
-  function card(o) {
-    var r = o.r, li = el("li", "row " + o.colour);
-    var top = el("div", "top"); top.appendChild(el("span", null, r.team || "Employer not named")); top.appendChild(el("span", null, o.label)); li.appendChild(top);
-    li.appendChild(el("h2", "role", r.role));
-    var facts = el("div", "facts");
-    [r.series, r.type, r.location, r.series ? r.country : null, r.start ? "Start: " + r.start : null].forEach(function (t) { if (t) facts.appendChild(el("span", null, t)); });
-    li.appendChild(facts);
-    li.appendChild(el("div", "date", r.closes ? "Closes " + fmtDay(r.closes) + (o.exact ? ", " + fmtTime(o.exact) + " UK" : "") : "No closing date listed"));
+  function row(o) {
+    var r = o.r, hasUrl = typeof r.url === "string" && r.url.indexOf("https://") === 0;
+    var a = el(hasUrl ? "a" : "div", "row" + (o.group === 2 ? " closed" : ""));
+    if (hasUrl) { a.href = r.url; a.target = "_blank"; a.rel = "noopener noreferrer"; }
+    var team = r.team || "Employer not named";
+    var place = [r.location, r.series ? r.country : null].filter(Boolean).join(", ");
+    var main = el("div"); main.style.minWidth = "0";
+    main.appendChild(el("div", "role", r.role));
+    var meta = el("div", "meta");
+    var mob = el("span", "m-only", team + (place ? " · " + String(r.location || r.country).split(",")[0] : "") + " · ");
+    meta.appendChild(mob);
+    meta.appendChild(document.createTextNode([r.series, r.type, r.start ? "Starts " + r.start : null].filter(Boolean).join(" · ")));
+    main.appendChild(meta);
     if (r.eligibility || r.note) {
-      var d = el("details"); d.appendChild(el("summary", null, "Details"));
+      var d = el("details"), s = el("summary", null, "Details");
+      s.addEventListener("click", function (e) { e.stopPropagation(); });
+      d.addEventListener("click", function (e) { if (e.target !== s) e.preventDefault(); });
+      d.appendChild(s);
       if (r.eligibility) d.appendChild(el("p", null, "Eligibility: " + r.eligibility));
       if (r.note) d.appendChild(el("p", null, r.note));
-      li.appendChild(d);
+      main.appendChild(d);
     }
-    if (typeof r.url === "string" && r.url.indexOf("https://") === 0) {
-      var a = el("a", "go", "View posting ↗"); a.href = r.url; a.target = "_blank"; a.rel = "noopener noreferrer"; li.appendChild(a);
-    }
-    return li;
+    a.appendChild(main);
+    a.appendChild(el("span", "team", team));
+    a.appendChild(el("span", "loc", place || "—"));
+    var dl = el("div", "dl"), pill = el("span", "pill");
+    pill.style.setProperty("--k", o.k);
+    pill.appendChild(el("span", "dot"));
+    pill.appendChild(el("span", "long", o.long));
+    pill.appendChild(el("span", "short", o.short));
+    dl.appendChild(pill);
+    dl.appendChild(el("span", "date", r.closes ? fmtDay(r.closes, true) + (o.exact ? ", " + fmtTime(o.exact) : "") : "No date listed"));
+    a.appendChild(dl);
+    a.appendChild(el("span", "arrow", hasUrl ? "↗" : ""));
+    return a;
   }
 
   function render() {
     if (!rows) return;
-    var all = rows.filter(inView).map(describe).sort(function (a, b) { return a.group - b.group || b.key - a.key || String(a.r.team).localeCompare(String(b.r.team)); });
-    $("n-open").textContent = all.filter(function (o) { return o.group === 0; }).length;
-    $("n-soon").textContent = all.filter(function (o) { return o.group === 0 && o.days != null && o.days <= 7; }).length;
-    $("n-unc").textContent = all.filter(function (o) { return o.group === 1; }).length;
-    var list = $("list"); list.textContent = "";
-    var shown = all.filter(function (o) { return filter === "all" || o.group === +filter; });
-    if (!shown.length) list.appendChild(el("li", "msg", "No roles here right now."));
-    shown.forEach(function (o) { list.appendChild(card(o)); });
-    if (synced) { var d = new Date(synced); $("synced").textContent = "Copied from Airtable " + fmtDay(londonDay(d)) + ", " + fmtTime(d); }
+    var all = rows.filter(inView).map(describe);
+    var chips = $("chips"); chips.textContent = "";
+    FILTERS.forEach(function (f) {
+      var b = el("button"); b.type = "button"; b.setAttribute("aria-pressed", String(filter === f[0]));
+      var dot = el("span", "dot"); if (f[2]) b.style.setProperty("--d", f[2]); b.appendChild(dot);
+      b.appendChild(el("span", null, f[1]));
+      b.appendChild(el("span", "c", all.filter(function (o) { return match(f[0], o); }).length));
+      b.addEventListener("click", function () { filter = f[0]; render(); });
+      chips.appendChild(b);
+    });
+    var q = query.trim().toLowerCase();
+    var shown = all.filter(function (o) { return match(filter, o); }).filter(function (o) {
+      return !q || [o.r.role, o.r.team, o.r.location, o.r.country, o.r.type, o.r.series].join(" ").toLowerCase().indexOf(q) !== -1;
+    });
+    var dv = function (o) { return o.days == null ? 9999 : o.days; };
+    var cmp = sort === "latest" ? function (a, b) { return dv(b) - dv(a); }
+      : sort === "team" ? function (a, b) { return String(a.r.team).localeCompare(String(b.r.team)); }
+      : function (a, b) { return dv(a) - dv(b); };
+    var rank = function (o) { return o.group === 2 ? 2 : o.group === 1 ? 1 : 0; };
+    shown.sort(function (a, b) { return rank(a) - rank(b) || cmp(a, b) || String(a.r.team).localeCompare(String(b.r.team)); });
+
+    var list = $("list"), head = list.firstElementChild;
+    list.textContent = ""; list.appendChild(head);
+    if (!shown.length) list.appendChild(el("div", "msg", "No roles match."));
+    shown.forEach(function (o) { list.appendChild(row(o)); });
+
+    var open = all.filter(function (o) { return o.group === 0; }).length;
+    var soon = all.filter(function (o) { return match("d5", o); }).length;
+    $("sub").textContent = open + " open · " + soon + " closing within 5 days";
+    if (synced) { var d = new Date(synced); $("foot").textContent = "Copied from Airtable " + fmtDay(londonDay(d), true) + ", " + fmtTime(d) + ". Always confirm the deadline on the posting before applying."; }
   }
 
   var last = "";
   function load() {
     fetch("listings.json?t=" + Date.now(), { cache:"no-store" })
       .then(function (res) { if (!res.ok) throw new Error(res.status); return res.text(); })
-      .then(function (text) {
-        if (text === last) return render();
-        var j = JSON.parse(text); last = text; rows = j.listings; synced = j.syncedAt; render();
-      })
+      .then(function (text) { if (text === last) return render(); var j = JSON.parse(text); last = text; rows = j.listings; synced = j.syncedAt; render(); })
       .catch(function () {
-        if (!rows) { $("synced").textContent = "Not loaded"; $("list").textContent = ""; $("list").appendChild(el("li", "msg", "Could not load the roles. Check your connection and reload.")); }
+        if (!rows) { $("sub").textContent = "Not loaded"; var list = $("list"), head = list.firstElementChild; list.textContent = ""; list.appendChild(head); list.appendChild(el("div", "msg", "Could not load the roles. Check your connection and reload.")); }
       });
   }
-  document.querySelectorAll("button[data-f]").forEach(function (b) {
-    b.addEventListener("click", function () {
-      filter = b.dataset.f;
-      document.querySelectorAll("button[data-f]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-      render();
-    });
-  });
-  function press(attr, value) {
-    document.querySelectorAll("button[" + attr + "]").forEach(function (x) { x.setAttribute("aria-pressed", String(x.getAttribute(attr) === value)); });
-  }
-  document.querySelectorAll("button[data-tab]").forEach(function (b) {
-    b.addEventListener("click", function () { tab = b.dataset.tab; press("data-tab", tab); $("regions").hidden = tab !== "other"; render(); });
-  });
-  document.querySelectorAll("button[data-region]").forEach(function (b) {
-    b.addEventListener("click", function () { region = b.dataset.region; press("data-region", region); render(); });
-  });
+  function press(attr, value) { document.querySelectorAll("button[" + attr + "]").forEach(function (x) { x.setAttribute("aria-pressed", String(x.getAttribute(attr) === value)); }); }
+  document.querySelectorAll("button[data-tab]").forEach(function (b) { b.addEventListener("click", function () { tab = b.dataset.tab; press("data-tab", tab); $("regions").hidden = tab !== "other"; render(); }); });
+  document.querySelectorAll("button[data-region]").forEach(function (b) { b.addEventListener("click", function () { region = b.dataset.region; press("data-region", region); render(); }); });
+  $("q").addEventListener("input", function (e) { query = e.target.value; render(); });
+  $("sort").addEventListener("change", function (e) { sort = e.target.value; render(); });
   load();
   document.addEventListener("visibilitychange", function () { if (!document.hidden) load(); });
   setInterval(render, 60000);
