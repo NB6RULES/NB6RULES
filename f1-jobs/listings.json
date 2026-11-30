@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-30T00:30:16.196Z",
+ "syncedAt": "2026-11-30T21:31:58.318Z",
  "listings": [
   {
    "role": "AI Engineering Student Placement",
@@ -63,7 +63,7 @@
    "type": "Placement / internship",
    "status": "Unconfirmed",
    "start": "July 2027",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "note": "Seen in search results only; link is the vacancies list page, and the part of it that loaded did not show this role.",
    "series": "Motorsport (series not stated)",
    "country": "UK"
@@ -159,8 +159,8 @@
    "exact": "2026-12-02T21:00:00.000Z",
    "location": "Bicester / Hinwil",
    "start": "1 September 2027",
-   "checked": "2026-11-29",
-   "note": "Corrected 29 Nov: was wrongly marked Closed. The official page shows 2 Dec, 22:00 CET (21:00 UK), listed under Hinwil; no separate Bicester deadline given."
+   "checked": "2026-11-30",
+   "note": "Corrected 29 Nov: was wrongly marked Closed. The official page shows 2 Dec, 22:00 CET (21:00 UK), listed under Hinwil; no separate Bicester deadline given. 30 Nov: confirmed on the official page; start 1 Sep 2027, UK interviews expected in June. Only a Commercial vacancy card showed in the loaded text, so check which engineering roles are offered at Bicester."
   },
   {
    "role": "UK Graduate Programme 2026 (Aero Performance, Software)",
@@ -250,7 +250,8 @@
    "status": "Open",
    "location": "Redhill, Surrey",
    "eligibility": "UK applicants only. Recent motorsport or automotive engineering graduate; BEng 2:1 and B+E licence desirable.",
-   "note": "Apply buttons on the listing; no closing date shown.",
+   "checked": "2026-11-30",
+   "note": "Apply buttons on the listing; no closing date shown. 30 Nov: still live, marked as a re-listed job.",
    "series": "Motorsport (series not stated)",
    "country": "UK"
   },
@@ -299,6 +300,30 @@
    "country": "United States"
   },
   {
+   "role": "2027 Summer Intern - Motorsports Aero-Thermal Engineering",
+   "team": "General Motors",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Milford, Michigan",
+   "start": "Summer 2027",
+   "checked": "2026-11-30",
+   "note": "Seen in search results only; no direct advert link, eligibility not checked. Source: https://www.simplyhired.com/search?q=motorsports+internship",
+   "series": "Motorsport (series not stated)",
+   "country": "United States"
+  },
+  {
+   "role": "2027 Summer Intern - Motorsports Aerodynamics",
+   "team": "General Motors",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Concord, North Carolina",
+   "start": "Summer 2027",
+   "checked": "2026-11-30",
+   "note": "Seen in search results only; no direct advert link, eligibility not checked. Source: https://www.simplyhired.com/search?q=motorsports+internship",
+   "series": "Motorsport (series not stated)",
+   "country": "United States"
+  },
+  {
    "role": "Graduate Engineers",
    "url": "https://www.motorsportjobs.com/en/job/graduate-engineers-4",
    "type": "Graduate role",
@@ -341,6 +366,19 @@
    "country": "United States"
   },
   {
+   "role": "Project and Race Support Engineer (Spring 2027 internship)",
+   "team": "Hendrick Motorsports",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Charlotte, North Carolina",
+   "start": "Spring 2027",
+   "eligibility": "Enrolled in a 4-year engineering-related degree, or holding an engineering or technical degree.",
+   "checked": "2026-11-30",
+   "note": "Seen in search results only; no direct advert link. Source: https://www.indeed.com/q-race-engineer-intern-jobs.html",
+   "series": "NASCAR",
+   "country": "United States"
+  },
+  {
    "role": "MEGA Program 2026 (race car internship pathway)",
    "team": "Indian Motorsports Academy",
    "url": "https://indianmotorsportsacademy.com/mega2026",
@@ -351,6 +389,18 @@
    "note": "Training programme with internship (Indian F4, Indian Racing League), not a job. Seen in search results only; fees and dates not checked.",
    "series": "Indian motorsport",
    "country": "India"
+  },
+  {
+   "role": "INDYCAR Engineering Intern, 2027 Season",
+   "team": "IndyCar",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Indianapolis",
+   "start": "2027 season",
+   "checked": "2026-11-30",
+   "note": "Employer: Penske Entertainment. Seen in search results only; no direct advert link, eligibility not checked. Source: https://www.simplyhired.com/search?q=motorsports+internship",
+   "series": "IndyCar",
+   "country": "United States"
   },
   {
    "role": "IT Operations Intern, 2027 Season",
@@ -436,8 +486,8 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Woking",
-   "checked": "2026-11-29",
-   "note": "Seen on a job board. 29 Nov: not among the open positions on McLaren's careers page."
+   "checked": "2026-11-30",
+   "note": "Seen on a job board. 29 and 30 Nov: not among the open positions on McLaren's careers page."
   },
   {
    "role": "Engineering Graduate Programme 2027",
@@ -469,7 +519,7 @@
    "type": "Junior / early career",
    "status": "Open",
    "location": "Woking",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "note": "Listed on the McLaren careers page; no closing date shown. The link is the careers home page, not a direct advert."
   },
   {
@@ -479,7 +529,7 @@
    "type": "Junior / early career",
    "status": "Open",
    "location": "Woking",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "note": "Not an engineering role. Listed on McLaren careers page; link is the careers home page, not a direct advert. No closing date shown."
   },
   {
@@ -491,7 +541,7 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs at least one year of course left from the start date; right to work.",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list."
   },
   {
@@ -499,22 +549,22 @@
    "team": "Mercedes F1",
    "url": "https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-commercial-strategy-industrial-placement-2ll1y1trnf7r9",
    "type": "Placement / internship",
-   "status": "Open",
+   "status": "Unconfirmed",
    "closes": "2026-12-08",
    "location": "Brackley",
-   "checked": "2026-11-29",
-   "note": "Not an engineering role. Students."
+   "checked": "2026-11-30",
+   "note": "Not an engineering role. Students. 30 Nov: not on the official Mercedes vacancies list."
   },
   {
    "role": "E-Commerce Industrial Placement",
    "team": "Mercedes F1",
    "url": "https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-e-commerce-industrial-placement-2gk47otwhj7eo",
    "type": "Placement / internship",
-   "status": "Open",
+   "status": "Unconfirmed",
    "closes": "2026-12-08",
    "location": "Brackley",
-   "checked": "2026-11-29",
-   "note": "Not an engineering role. Students."
+   "checked": "2026-11-30",
+   "note": "Not an engineering role. Students. 30 Nov: not on the official Mercedes vacancies list."
   },
   {
    "role": "Graduate Composite Design Engineer",
@@ -524,8 +574,8 @@
    "status": "Open",
    "location": "Brackley",
    "eligibility": "2:1 or equivalent preferred. No right-to-work wording seen.",
-   "checked": "2026-11-29",
-   "note": "Official advert with an Apply button; closing date field is blank. Start date and posting date not stated."
+   "checked": "2026-11-30",
+   "note": "Official advert with an Apply button; closing date field is blank. Start date and posting date not stated. 30 Nov: advert page still live, but the role did not appear on the main vacancies list, so apply soon."
   },
   {
    "role": "Graduate Electronics Engineer",
@@ -544,7 +594,7 @@
    "status": "Unconfirmed",
    "location": "Brackley",
    "start": "Immediate joiners or 2027 finishers",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "note": "On the team's graduate page, no closing date shown. The apply link on that page could not be opened to confirm it is live: https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=822&company=MBGPProd"
   },
   {
@@ -556,41 +606,41 @@
    "location": "Brackley",
    "start": "Immediate joiners or 2027 finishers",
    "eligibility": "Right-to-work requirements apply; any visa sponsorship follows Home Office rules. Mechanical engineering degree, 2:1 or similar.",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "note": "Non-F1 project work at the team. No closing date shown. 29 Nov: not on either page of the official vacancies list."
   },
   {
    "role": "Graphic Design Industrial Placement",
    "team": "Mercedes F1",
-   "url": "https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-graphic-design-industrial-placement-2gk482v0ed9f7",
+   "url": "https://www.mercedesamgf1.com/careers/vacancies/901",
    "type": "Placement / internship",
    "status": "Open",
    "closes": "2026-12-08",
    "location": "Brackley",
-   "checked": "2026-11-29",
-   "note": "Not an engineering role. Students."
+   "checked": "2026-11-30",
+   "note": "Not an engineering role. Students. Closing date from https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-graphic-design-industrial-placement-2gk482v0ed9f7"
   },
   {
    "role": "Health & Wellbeing Industrial Placement",
    "team": "Mercedes F1",
-   "url": "https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-health-wellbeing-industrial-placement-2gk48ux881dg9",
+   "url": "https://www.mercedesamgf1.com/careers/vacancies/903",
    "type": "Placement / internship",
    "status": "Open",
    "closes": "2026-12-08",
    "location": "Brackley",
-   "checked": "2026-11-29",
-   "note": "Not an engineering role. Students."
+   "checked": "2026-11-30",
+   "note": "Not an engineering role. Students. Closing date from https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-health-wellbeing-industrial-placement-2gk48ux881dg9"
   },
   {
    "role": "Marketing Operations Industrial Placement",
    "team": "Mercedes F1",
-   "url": "https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-marketing-operations-industrial-placement-2gk48gw4b7bfq",
+   "url": "https://www.mercedesamgf1.com/careers/vacancies/902",
    "type": "Placement / internship",
    "status": "Open",
    "closes": "2026-12-08",
    "location": "Brackley",
-   "checked": "2026-11-29",
-   "note": "Not an engineering role. Students."
+   "checked": "2026-11-30",
+   "note": "Not an engineering role. Students. Closing date from https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-marketing-operations-industrial-placement-2gk48gw4b7bfq"
   },
   {
    "role": "Operations Data Analysis Industrial Placement",
@@ -600,7 +650,7 @@
    "status": "Open",
    "closes": "2026-12-08",
    "location": "Brackley",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "note": "Closing date from https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-operations-data-analysis-industrial-placement-2gk49mzg1phhb"
   },
   {
@@ -612,7 +662,7 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs a year of study remaining after the placement; right to work.",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list."
   },
   {
@@ -624,7 +674,7 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs at least one year of course left from the start date; UK right to work.",
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list."
   },
   {
@@ -632,22 +682,25 @@
    "team": "Mercedes HPP",
    "url": "https://www.ziprecruiter.co.uk/jobs/644032731-accelerating-women-in-engineering-programme-at-mercedes-amg",
    "type": "Graduate scheme",
-   "status": "Unconfirmed",
+   "status": "Closed",
+   "closes": "2026-11-09",
    "location": "Brixworth",
    "start": "September 2027",
-   "note": "Programme aimed at women in engineering; graduate and placement routes. No closing date seen; workshop day 11 December."
+   "checked": "2026-11-30",
+   "note": "Programme aimed at women in engineering; graduate and placement routes. Closing date 9 Nov from the placement version of the advert (search copy): https://higherin.com/jobs/46074/mercedes-amg-high-performance-powertrains-ltd/accelerating-women-in-engineering-placement-2027"
   },
   {
    "role": "Automation Graduate",
    "team": "Mercedes HPP",
    "url": "https://careersmanager.pageuppeople.com/920/cw/en/job/498334/automation-graduate",
    "type": "Graduate scheme",
-   "status": "Unconfirmed",
+   "status": "Open",
+   "closes": "2026-12-31",
    "location": "Brixworth",
    "start": "September 2027",
    "eligibility": "BEng in a relevant engineering degree, on track for 2:1 or above. No visa wording seen.",
-   "checked": "2026-11-29",
-   "note": "Details from https://formulacareers.com/job/automation-graduate-4/ ; official apply link not opened. No closing date shown. Assessment centre February 2027. £33,000."
+   "checked": "2026-11-30",
+   "note": "30 Nov: verified on https://www.gradcracker.com/hub/398/mercedes-amg-hpp/graduate-job/86868/automation-graduate (deadline 31 Dec, September 2027 start, £33,000, Job ID 498334). Assessment centre February 2027. Specialise in software, mechatronics or machine vision."
   },
   {
    "role": "Electronics Engineering Placement 2027",
@@ -788,7 +841,7 @@
    "exact": "2026-11-30T08:00:00.000Z",
    "location": "Milton Keynes",
    "start": "2027 intake, month not found",
-   "checked": "2026-11-27",
+   "checked": "2026-11-30",
    "note": "Closes 08:00 UK time. 2-year rotational scheme: materials, ICE/hybrid design, design for manufacture."
   },
   {
