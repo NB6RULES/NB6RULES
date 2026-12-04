@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-03T10:23:41.302Z",
+ "syncedAt": "2026-12-04T08:04:11.360Z",
  "listings": [
   {
    "role": "AI Engineering Student Placement",
@@ -39,6 +39,78 @@
    "start": "July 2027"
   },
   {
+   "role": "Stage: automated geometry optimisation with CFD and AI",
+   "team": "Alpine",
+   "url": "https://jobs.formulacareers.com/jobs/alpine%20racing%3AJOBREQ_50286745",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Viry-Châtillon",
+   "checked": "2026-12-04",
+   "note": "French internship (Bac+5 level). Seen on the Formula Careers placements list; advert not opened.",
+   "series": "Motorsport (series not stated)",
+   "country": "France"
+  },
+  {
+   "role": "Stage: CFD and thermal simulation tool development",
+   "team": "Alpine",
+   "url": "https://jobs.formulacareers.com/jobs/alpine%20racing%3AJOBREQ_50286761",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Viry-Châtillon",
+   "checked": "2026-12-04",
+   "note": "French internship (Bac+5 level). Seen on the Formula Careers placements list; advert not opened.",
+   "series": "Motorsport (series not stated)",
+   "country": "France"
+  },
+  {
+   "role": "Stage: control systems modelling and validation",
+   "team": "Alpine",
+   "url": "https://jobs.formulacareers.com/jobs/alpine%20racing%3AJOBREQ_50286741",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Viry-Châtillon",
+   "checked": "2026-12-04",
+   "note": "French internship (Bac+5 level). Seen on the Formula Careers placements list; advert not opened.",
+   "series": "Motorsport (series not stated)",
+   "country": "France"
+  },
+  {
+   "role": "Stage: coupled 1D/3D fluid circuit modelling",
+   "team": "Alpine",
+   "url": "https://jobs.formulacareers.com/jobs/alpine%20racing%3AJOBREQ_50286754",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Viry-Châtillon",
+   "checked": "2026-12-04",
+   "note": "French internship (Bac+5 level). Seen on the Formula Careers placements list; advert not opened.",
+   "series": "Motorsport (series not stated)",
+   "country": "France"
+  },
+  {
+   "role": "Stage: fluid mechanics",
+   "team": "Alpine",
+   "url": "https://jobs.formulacareers.com/jobs/alpine%20racing%3AJOBREQ_50286766",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Viry-Châtillon",
+   "checked": "2026-12-04",
+   "note": "French internship (Bac+5 level). Seen on the Formula Careers placements list; advert not opened.",
+   "series": "Motorsport (series not stated)",
+   "country": "France"
+  },
+  {
+   "role": "Stage: non-linear dynamic calculations",
+   "team": "Alpine",
+   "url": "https://jobs.formulacareers.com/jobs/alpine%20racing%3AJOBREQ_50286769",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Viry-Châtillon",
+   "checked": "2026-12-04",
+   "note": "French internship (Bac+5 level). Seen on the Formula Careers placements list; advert not opened.",
+   "series": "Motorsport (series not stated)",
+   "country": "France"
+  },
+  {
    "role": "Strategy Student Placement 2027",
    "team": "Alpine",
    "url": "https://www.brightnetwork.co.uk/graduate-jobs/alpine-racing-limited/strategy-student-placement-enstone-2027-alyq",
@@ -63,8 +135,8 @@
    "type": "Placement / internship",
    "status": "Unconfirmed",
    "start": "July 2027",
-   "checked": "2026-11-30",
-   "note": "Seen in search results only; link is the vacancies list page, and the part of it that loaded did not show this role.",
+   "checked": "2026-12-04",
+   "note": "Seen in search results only; link is the vacancies list page, and the part of it that loaded did not show this role (same on 4 Dec).",
    "series": "Motorsport (series not stated)",
    "country": "UK"
   },
@@ -75,8 +147,8 @@
    "type": "Placement / internship",
    "status": "Unconfirmed",
    "eligibility": "Undergraduates with at least two years completed, on track for 2:1. Legal right to work in the UK required.",
-   "checked": "2026-11-29",
-   "note": "Seen in search results only; advert page returned an error. 13-month placement.",
+   "checked": "2026-12-04",
+   "note": "Seen in search results only; advert page returned an error. 13-month placement. 4 Dec: not among the vacancies shown on the loaded part of the AP Racing list.",
    "series": "Motorsport (series not stated)",
    "country": "UK"
   },
@@ -189,14 +261,14 @@
   {
    "role": "Motorsport Engineering Internship 2027",
    "team": "Bosch Motorsport",
-   "url": "https://zapply.jobs/jobs/5ca829df-4e2d-4211-9ff2-78a412e6b558/",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158110593-motorsport-engineering-internship-2027",
    "type": "Placement / internship",
    "status": "Unconfirmed",
-   "location": "Michigan",
+   "location": "Farmington Hills, Michigan",
    "start": "2027",
    "eligibility": "Currently pursuing a BS in Engineering or Computer Science. Eligible to work in the US without sponsorship (per https://www.dreamworkhq.com/job/c9154e01-ef5a-4ea5-98d9-d43c156cc406).",
-   "checked": "2026-12-03",
-   "note": "Job-board copy seen in search results only.",
+   "checked": "2026-12-04",
+   "note": "4 Dec: official advert link found, seen in search results only. Needs 1+ years hands-on motorsport experience; pursuing a BS. Earlier link: https://zapply.jobs/jobs/5ca829df-4e2d-4211-9ff2-78a412e6b558/",
    "series": "Motorsport (series not stated)",
    "country": "United States"
   },
@@ -422,6 +494,45 @@
    "country": "United States"
   },
   {
+   "role": "2027 Internship - Compound Engineer",
+   "team": "Hoosier Racing Tire",
+   "url": "https://jobs.formulacareers.com/jobs/hoosier%3A744000151602049",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Plymouth, Indiana",
+   "start": "2027",
+   "checked": "2026-12-04",
+   "note": "Seen on the Formula Careers placements list; advert and eligibility not checked.",
+   "series": "Motorsport (series not stated)",
+   "country": "United States"
+  },
+  {
+   "role": "2027 Internship - Manufacturing Engineer",
+   "team": "Hoosier Racing Tire",
+   "url": "https://jobs.formulacareers.com/jobs/hoosier%3A744000151462939",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Plymouth, Indiana",
+   "start": "2027",
+   "checked": "2026-12-04",
+   "note": "Seen on the Formula Careers placements list; advert and eligibility not checked.",
+   "series": "Motorsport (series not stated)",
+   "country": "United States"
+  },
+  {
+   "role": "2027 Internship - Tire Engineering & Product Development",
+   "team": "Hoosier Racing Tire",
+   "url": "https://jobs.formulacareers.com/jobs/hoosier%3A744000151462349",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Plymouth, Indiana",
+   "start": "2027",
+   "checked": "2026-12-04",
+   "note": "Seen on the Formula Careers placements list; advert and eligibility not checked.",
+   "series": "Motorsport (series not stated)",
+   "country": "United States"
+  },
+  {
    "role": "MEGA Program 2026 (race car internship pathway)",
    "team": "Indian Motorsports Academy",
    "url": "https://indianmotorsportsacademy.com/mega2026",
@@ -571,7 +682,7 @@
    "status": "Open",
    "location": "Banbury",
    "eligibility": "Recent graduate or placement student; holding or studying for a relevant degree (mechanical, electrical, motorsport engineering, computer science, maths etc). No visa wording seen.",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Full time. Apply button live on 3 Dec; no closing date or start date shown. Simulator running and development: Matlab/Simulink, C++/Python, wiring, vehicle dynamics. Some weekend work.",
    "series": "Formula E",
    "country": "UK"
@@ -605,7 +716,7 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Woking",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Seen on a job board. 29 Nov to 3 Dec: not among the open positions on McLaren's careers page."
   },
   {
@@ -632,13 +743,24 @@
    "note": "Link is a news article."
   },
   {
+   "role": "Graduate, Aero Performance Engineer",
+   "team": "McLaren",
+   "url": "https://fluidjobs.com/jobs/818203732-graduate-aero-performance-engineer",
+   "type": "Graduate role",
+   "status": "Unconfirmed",
+   "location": "Woking",
+   "eligibility": "MSc, MEng or PhD in Aerodynamics, Engineering or equivalent, 2:1 or above. No visa wording seen.",
+   "checked": "2026-12-04",
+   "note": "Job-board copy, page loaded. Not among the 13 open positions on https://racingcareers.mclaren.com/ on 4 Dec. No closing, posting or start date shown."
+  },
+  {
    "role": "Junior Aerodynamics Design Engineer",
    "team": "McLaren",
    "url": "https://racingcareers.mclaren.com/",
    "type": "Junior / early career",
    "status": "Open",
    "location": "Woking",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Listed on the McLaren careers page; no closing date shown. The link is the careers home page, not a direct advert."
   },
   {
@@ -648,7 +770,7 @@
    "type": "Junior / early career",
    "status": "Open",
    "location": "Woking",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Not an engineering role. Listed on McLaren careers page; link is the careers home page, not a direct advert. No closing date shown."
   },
   {
@@ -660,7 +782,7 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs at least one year of course left from the start date; right to work.",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec: still not listed."
   },
   {
@@ -672,7 +794,7 @@
    "closes": "2026-12-08",
    "exact": "2026-12-08T23:59:00.000Z",
    "location": "Brackley",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Not an engineering role. Students. 1 Dec: now on the official Mercedes vacancies list. Official placements page: closes 23:59, 8 Dec."
   },
   {
@@ -684,7 +806,7 @@
    "closes": "2026-12-08",
    "exact": "2026-12-08T23:59:00.000Z",
    "location": "Brackley",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Not an engineering role. Students. 1 Dec: now on the official Mercedes vacancies list. Official placements page: closes 23:59, 8 Dec."
   },
   {
@@ -697,7 +819,7 @@
    "exact": "2026-12-09T23:59:00.000Z",
    "location": "Brackley",
    "eligibility": "2:1 or equivalent preferred. No right-to-work wording seen.",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "1 Dec: on page 2 of the official vacancies list (no date there). Closing 9 Dec 23:59 UTC is from https://tracksidecareers.com/jobs/mercedes/graduate-composite-design-engineer-12a14a, which cites the team careers site. Start date not stated. 2 Dec: official advert loads with Apply button, but it did not show in the vacancies list pages that loaded. Wants a strong degree (2:1 desirable) in Motorsport, Mechanical or similar; questionnaire plus cover letter and CV as one PDF. 3 Dec: on page 2 of the official list, advert live with Apply button."
   },
   {
@@ -717,7 +839,7 @@
    "status": "Unconfirmed",
    "location": "Brackley",
    "start": "Immediate joiners or 2027 finishers",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "On the team's graduate page, no closing date shown. The apply link on that page could not be opened to confirm it is live: https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=822&company=MBGPProd 2 Dec: not on the official vacancies list."
   },
   {
@@ -729,7 +851,7 @@
    "location": "Brackley",
    "start": "Immediate joiners or 2027 finishers",
    "eligibility": "Right-to-work requirements apply; any visa sponsorship follows Home Office rules. Mechanical engineering degree, 2:1 or similar.",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Non-F1 project work at the team. No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec: still not listed."
   },
   {
@@ -741,7 +863,7 @@
    "closes": "2026-12-08",
    "exact": "2026-12-08T23:59:00.000Z",
    "location": "Brackley",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Not an engineering role. Students. Closing date from https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-graphic-design-industrial-placement-2gk482v0ed9f7"
   },
   {
@@ -753,7 +875,7 @@
    "closes": "2026-12-08",
    "exact": "2026-12-08T23:59:00.000Z",
    "location": "Brackley",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Not an engineering role. Students. Closing date from https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-health-wellbeing-industrial-placement-2gk48ux881dg9"
   },
   {
@@ -765,7 +887,7 @@
    "closes": "2026-12-08",
    "exact": "2026-12-08T23:59:00.000Z",
    "location": "Brackley",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Not an engineering role. Students. Closing date from https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-marketing-operations-industrial-placement-2gk48gw4b7bfq"
   },
   {
@@ -777,7 +899,7 @@
    "closes": "2026-12-08",
    "exact": "2026-12-08T23:59:00.000Z",
    "location": "Brackley",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Closing date from https://jobs.formulacareers.com/jobs/mercedes-amg-petronas-f1-team-operations-data-analysis-industrial-placement-2gk49mzg1phhb"
   },
   {
@@ -789,7 +911,7 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs a year of study remaining after the placement; right to work.",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec: still not listed."
   },
   {
@@ -801,7 +923,7 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs at least one year of course left from the start date; UK right to work.",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec: still not listed."
   },
   {
@@ -827,7 +949,7 @@
    "location": "Brixworth",
    "start": "September 2027",
    "eligibility": "BEng in a relevant engineering degree, on track for 2:1 or above. No visa wording seen.",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "30 Nov: verified on https://www.gradcracker.com/hub/398/mercedes-amg-hpp/graduate-job/86868/automation-graduate (deadline 31 Dec, September 2027 start, £33,000, Job ID 498334). Assessment centre February 2027. Specialise in software, mechatronics or machine vision."
   },
   {
@@ -839,7 +961,7 @@
    "closes": "2027-02-05",
    "exact": "2027-02-05T08:00:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Seen on Trackside's early-careers list; advert and eligibility not checked."
   },
   {
@@ -857,12 +979,12 @@
    "team": "Mercedes HPP",
    "url": "https://tracksidecareers.com/jobs/mercedes-hpp/engine-build-placement-1c5a8d",
    "type": "Placement / internship",
-   "status": "Open",
+   "status": "Closed",
    "closes": "2026-12-03",
    "exact": "2026-12-03T08:00:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-03",
-   "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 3 Dec 07:38: still listed, closes 08:00 UK today."
+   "checked": "2026-12-04",
+   "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 3 Dec 07:38: still listed, closes 08:00 UK today. 4 Dec: closing time passed; no longer listed."
   },
   {
    "role": "ERS Build Placement",
@@ -873,7 +995,7 @@
    "closes": "2026-12-31",
    "exact": "2026-12-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Seen on Trackside's early-careers list; advert and eligibility not checked."
   },
   {
@@ -897,7 +1019,7 @@
    "closes": "2026-12-31",
    "exact": "2026-12-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Seen on Trackside's early-careers list; advert and eligibility not checked."
   },
   {
@@ -909,7 +1031,7 @@
    "closes": "2027-01-31",
    "exact": "2027-01-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "£33,000. Link is Trackside Careers, which links to the official advert. Start date and eligibility not seen. Employer holds a UK sponsor licence (per Trackside); that does not mean this role is sponsored."
   },
   {
@@ -921,7 +1043,7 @@
    "closes": "2026-12-31",
    "exact": "2026-12-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Seen on Trackside's early-careers list; advert and eligibility not checked."
   },
   {
@@ -954,7 +1076,7 @@
    "exact": "2026-12-07T08:00:00.000Z",
    "location": "Brixworth",
    "start": "2027",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "2-year scheme. Coordination more than hands-on engineering. Closes 08:00 on 7 Dec per https://tracksidecareers.com/early-careers"
   },
   {
@@ -987,7 +1109,7 @@
    "location": "Brixworth",
    "start": "August/September 2027",
    "eligibility": "2:1 or higher; Motorsport Engineering listed. Visa sponsorship not stated.",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "24-month scheme, £33,000. Closing time 08:00 on 31 Dec per https://tracksidecareers.com/early-careers"
   },
   {
@@ -1029,6 +1151,54 @@
    "country": "United States"
   },
   {
+   "role": "Praktikum Motorsport Antrieb (powertrain design / simulation)",
+   "team": "Porsche Motorsport",
+   "url": "https://jobs.formulacareers.com/jobs/porsche%3A18084",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Weissach",
+   "checked": "2026-12-04",
+   "note": "Seen on https://formulacareers.com/teams/2025-formula-1-internships-and-student-placements/ ; advert not opened.",
+   "series": "Porsche Motorsport",
+   "country": "Germany"
+  },
+  {
+   "role": "Praktikum Motorsport Elektrik (electrics)",
+   "team": "Porsche Motorsport",
+   "url": "https://jobs.formulacareers.com/jobs/porsche%3A21021",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Weissach",
+   "checked": "2026-12-04",
+   "note": "Seen on the Formula Careers placements list; advert not opened.",
+   "series": "Porsche Motorsport",
+   "country": "Germany"
+  },
+  {
+   "role": "Praktikum Motorsport Entwicklung Fahrwerk (chassis)",
+   "team": "Porsche Motorsport",
+   "url": "https://jobs.formulacareers.com/jobs/porsche%3A18804",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Weissach",
+   "checked": "2026-12-04",
+   "note": "Seen on the Formula Careers placements list; advert not opened.",
+   "series": "Porsche Motorsport",
+   "country": "Germany"
+  },
+  {
+   "role": "Praktikum Motorsport Entwicklung Karosserie (body)",
+   "team": "Porsche Motorsport",
+   "url": "https://jobs.formulacareers.com/jobs/porsche%3A20619",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Weissach",
+   "checked": "2026-12-04",
+   "note": "Seen on the Formula Careers placements list; advert not opened.",
+   "series": "Porsche Motorsport",
+   "country": "Germany"
+  },
+  {
    "role": "Praktikum Motorsport Planung (motorsport planning internship)",
    "team": "Porsche Motorsport",
    "url": "https://jobs.porsche.com/index.php?ac=jobad&id=18086",
@@ -1065,6 +1235,71 @@
    "note": "Job-board copy seen in search results only.",
    "series": "Motorsport (series not stated)",
    "country": "United States"
+  },
+  {
+   "role": "Chassis/Powertrain - 12-month Undergraduate Industrial Placement",
+   "team": "Prodrive",
+   "url": "https://careers.prodrive.com/vacancies/chassis-powertrain-12-month-undergraduate-industrial-placement",
+   "type": "Placement / internship",
+   "status": "Open",
+   "location": "Banbury",
+   "eligibility": "Titled as an undergraduate placement.",
+   "checked": "2026-12-04",
+   "note": "On Prodrive's official industrial placements list 4 Dec; advert page itself not opened. No closing date shown.",
+   "series": "Rally / endurance",
+   "country": "UK"
+  },
+  {
+   "role": "Control Systems - 12-month Undergraduate Industrial Placement",
+   "team": "Prodrive",
+   "url": "https://careers.prodrive.com/vacancies/control-systems-12-month-undergraduate-industrial-placement",
+   "type": "Placement / internship",
+   "status": "Open",
+   "location": "Banbury",
+   "eligibility": "Titled as an undergraduate placement.",
+   "checked": "2026-12-04",
+   "note": "On Prodrive's official industrial placements list 4 Dec. No closing date shown.",
+   "series": "Rally / endurance",
+   "country": "UK"
+  },
+  {
+   "role": "Customer Support - 12-month Undergraduate Industrial Placement",
+   "team": "Prodrive",
+   "url": "https://careers.prodrive.com/vacancies/customer-support-12-month-undergraduate-industrial-placement",
+   "type": "Placement / internship",
+   "status": "Open",
+   "location": "Banbury",
+   "eligibility": "Titled as an undergraduate placement.",
+   "checked": "2026-12-04",
+   "note": "Engineering support to race programmes. On Prodrive's official industrial placements list 4 Dec. No closing date shown.",
+   "series": "Rally / endurance",
+   "country": "UK"
+  },
+  {
+   "role": "Electrical Engineering - 12-month Undergraduate Industrial Placement",
+   "team": "Prodrive",
+   "url": "https://careers.prodrive.com/vacancies/electrical-engineering-12-month-undergraduate-industrial-placement",
+   "type": "Placement / internship",
+   "status": "Open",
+   "location": "Banbury",
+   "eligibility": "Titled as an undergraduate placement.",
+   "checked": "2026-12-04",
+   "note": "On Prodrive's official industrial placements list 4 Dec. No closing date shown. Posting date from a search copy of the advert.",
+   "series": "Rally / endurance",
+   "country": "UK"
+  },
+  {
+   "role": "Graduate/Junior Electrical Design Engineer",
+   "team": "Prodrive",
+   "url": "https://careers.prodrive.com/vacancies/graduate-junior-electrical-design-engineer",
+   "type": "Junior / early career",
+   "status": "Unconfirmed",
+   "location": "Banbury",
+   "eligibility": "Bachelor's or equivalent in Motorsport, Electronic Engineering or other relevant degree. No visa wording seen.",
+   "checked": "2026-12-04",
+   "note": "Official page loads with Apply Now, but posted 8 May 2026 and current vacancy list not checked.",
+   "series": "Rally / endurance",
+   "country": "UK"
   },
   {
    "role": "Prodrive graduate scheme",
@@ -1157,6 +1392,30 @@
    "note": "Link is a job-board list page that may be out of date."
   },
   {
+   "role": "Stage: modelling and simulation",
+   "team": "Stellantis Motorsport",
+   "url": "https://jobs.formulacareers.com/jobs/stellantis%3A19626",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Versailles",
+   "checked": "2026-12-04",
+   "note": "5 months. Seen on the Formula Careers placements list; advert not opened.",
+   "series": "Motorsport (series not stated)",
+   "country": "France"
+  },
+  {
+   "role": "Stage: powertrain integration for customer competition vehicles",
+   "team": "Stellantis Motorsport",
+   "url": "https://jobs.formulacareers.com/jobs/stellantis%3A19632",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Versailles Satory",
+   "checked": "2026-12-04",
+   "note": "5 months. Seen on the Formula Careers placements list; advert not opened.",
+   "series": "Motorsport (series not stated)",
+   "country": "France"
+  },
+  {
    "role": "Internship, driving simulation",
    "team": "Toyota Gazoo Racing Europe",
    "url": "https://www.motorsportjobs.com/us/job/internship-m-f-d-driving-simulation",
@@ -1209,7 +1468,7 @@
    "status": "Closed",
    "closes": "2026-09-16",
    "location": "Grove",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "note": "Link is a third-party article. Closing date from https://www.gameassessmentprep.com/arctic-shores/williams-racing"
   }
  ]
