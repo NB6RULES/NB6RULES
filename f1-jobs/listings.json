@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-13T00:17:37.592Z",
+ "syncedAt": "2026-12-13T23:55:33.518Z",
  "listings": [
   {
    "role": "Graduate Design Engineer",
@@ -552,7 +552,7 @@
    "location": "Concord, North Carolina",
    "start": "2027",
    "eligibility": "Engineering student (advert extract). Work authorisation wording not seen.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Cadillac F1 power unit programme. Trackside Careers (checked 6 Dec) shows it live and links to the GM Performance Power Units advert; no closing date. On-site in Concord, NC. US-based. 10 Dec: still on Trackside's early-careers list, no closing date. 11 Dec: still listed, no closing date.",
    "country": "United States"
   },
@@ -572,7 +572,7 @@
    "url": "https://www.racestaff.com/job/electronics-test-inspection-technician-5463",
    "status": "Open",
    "location": "Banbury",
-   "checked": "2026-12-09",
+   "checked": "2026-12-13",
    "note": "Technician role, not graduate-level. 6 Dec: still on the Haas UK careers page (BambooHR 949). 9 Dec: still on the page."
   },
   {
@@ -582,7 +582,7 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Banbury",
-   "checked": "2026-12-09",
+   "checked": "2026-12-13",
    "note": "Not an engineering role. 6 Dec: not on the Haas UK careers page, so status changed to Unconfirmed. 9 Dec: still not on the page (8 jobs, all tagged Experienced)."
   },
   {
@@ -592,7 +592,7 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Banbury",
-   "checked": "2026-12-09",
+   "checked": "2026-12-13",
    "note": "Seen on job-board copies only (JobLeads, on-site). Not on the Haas UK careers page on 6 Dec. Closing date, start date and eligibility not seen. Other Haas Banbury adverts say all employees need National Security Vetting clearance; not confirmed for this one. 9 Dec: still not on the Haas UK careers page."
   },
   {
@@ -840,7 +840,7 @@
    "status": "Open",
    "location": "Banbury",
    "eligibility": "Recent graduate or placement student; holding or studying for a relevant degree (mechanical, electrical, motorsport engineering, computer science, maths etc). No visa wording seen.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Full time. Apply button live on 3 Dec; no closing date or start date shown. Simulator running and development: Matlab/Simulink, C++/Python, wiring, vehicle dynamics. Some weekend work. 6 Dec: RaceStaff page (copy from 5 Dec 23:26 UTC) still live with Apply Now; ref VAC-5452. 9 Dec: RaceStaff student internship list loaded and still shows it (dated 19/11/2026). 11 Dec: still on the RaceStaff student internship list with Apply Now.",
    "series": "Formula E",
    "country": "UK"
@@ -900,7 +900,7 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Woking",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Seen on a job board. 29 Nov to 5 Dec: not among the open positions on McLaren's careers page. 6 Dec: still not among the 13 jobs on the page copy. 9 Dec: still not among the 13 jobs. 10 Dec: still not among the 13 jobs. 11 Dec: still not among the 13 jobs."
   },
   {
@@ -934,7 +934,7 @@
    "status": "Unconfirmed",
    "location": "Woking",
    "eligibility": "MSc, MEng or PhD in Aerodynamics, Engineering or equivalent, 2:1 or above. No visa wording seen.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Job-board copy, page loaded. Not among the 13 open positions on https://racingcareers.mclaren.com/ on 4 Dec or 5 Dec. No closing, posting or start date shown. 6 Dec: still not among the 13 jobs on the page copy. 9 Dec: still not among the 13 jobs. 10 Dec: still not among the 13 jobs."
   },
   {
@@ -944,7 +944,7 @@
    "type": "Junior / early career",
    "status": "Open",
    "location": "Woking",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Listed on the McLaren careers page; no closing date shown. The link is the careers home page, not a direct advert. 6 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 9 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 10 Dec: still listed (13 jobs; page copy, retrieval time not shown). 11 Dec: still listed (13 jobs; page copy, retrieval time not shown)."
   },
   {
@@ -954,7 +954,7 @@
    "type": "Junior / early career",
    "status": "Open",
    "location": "Woking",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Not an engineering role. Listed on McLaren careers page; link is the careers home page, not a direct advert. No closing date shown. 6 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 9 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 10 Dec: still listed (page copy, retrieval time not shown). 11 Dec: still listed (page copy, retrieval time not shown)."
   },
   {
@@ -966,7 +966,7 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs at least one year of course left from the start date; right to work.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed. 11 Dec: still not listed."
   },
   {
@@ -1023,7 +1023,7 @@
    "status": "Unconfirmed",
    "location": "Brackley",
    "start": "Immediate joiners or 2027 finishers",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "On the team's graduate page, no closing date shown. The apply link on that page could not be opened to confirm it is live: https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=822&company=MBGPProd 2 Dec: not on the official vacancies list. 5 Dec: still not on either page of the list. 6 Dec: still not on the official vacancies list. 10 Dec: still not on the official vacancies list (8 roles). 11 Dec: still not on the official vacancies list (9 roles, 1 page, none graduate or placement)."
   },
   {
@@ -1035,7 +1035,7 @@
    "location": "Brackley",
    "start": "Immediate joiners or 2027 finishers",
    "eligibility": "Right-to-work requirements apply; any visa sponsorship follows Home Office rules. Mechanical engineering degree, 2:1 or similar.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Non-F1 project work at the team. No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed."
   },
   {
@@ -1095,7 +1095,7 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs a year of study remaining after the placement; right to work.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed. 11 Dec: still not listed."
   },
   {
@@ -1107,7 +1107,7 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs at least one year of course left from the start date; UK right to work.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed."
   },
   {
@@ -1133,7 +1133,7 @@
    "location": "Brixworth",
    "start": "September 2027",
    "eligibility": "BEng in a relevant engineering degree, on track for 2:1 or above. No visa wording seen.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "30 Nov: verified on https://www.gradcracker.com/hub/398/mercedes-amg-hpp/graduate-job/86868/automation-graduate (deadline 31 Dec, September 2027 start, £33,000, Job ID 498334). Assessment centre February 2027. Specialise in software, mechatronics or machine vision. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside."
   },
   {
@@ -1145,7 +1145,7 @@
    "closes": "2027-02-05",
    "exact": "2027-02-05T08:00:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 08:00 UTC 5 Feb 2027). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside; Gradcracker copy shows Sep 2027 start, 12 months, £30,000, 2:1 expected, assessment centre March 2027. 11 Dec: still listed on Trackside."
   },
   {
@@ -1179,7 +1179,7 @@
    "closes": "2026-12-31",
    "exact": "2026-12-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside."
   },
   {
@@ -1203,7 +1203,7 @@
    "closes": "2026-12-31",
    "exact": "2026-12-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside."
   },
   {
@@ -1215,7 +1215,7 @@
    "closes": "2027-01-31",
    "exact": "2027-01-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "£33,000. Link is Trackside Careers, which links to the official advert. Start date and eligibility not seen. Employer holds a UK sponsor licence (per Trackside); that does not mean this role is sponsored. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Jan 2027). 9 Dec: still listed on Trackside (closes 23:55 UTC 31 Jan 2027). 10 Dec: still listed on Trackside."
   },
   {
@@ -1227,7 +1227,7 @@
    "closes": "2026-12-31",
    "exact": "2026-12-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside. 11 Dec: still listed on Trackside."
   },
   {
@@ -1293,7 +1293,7 @@
    "location": "Brixworth",
    "start": "August/September 2027",
    "eligibility": "2:1 or higher; Motorsport Engineering listed. Visa sponsorship not stated.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "24-month scheme, £33,000. Closing time 08:00 on 31 Dec per https://tracksidecareers.com/early-careers . 6 Dec: still listed there. 9 Dec: still listed there. 10 Dec: still listed there. 11 Dec: still listed there."
   },
   {
@@ -1389,7 +1389,7 @@
    "exact": "2026-12-16T04:59:00.000Z",
    "start": "26 May 2027",
    "eligibility": "US citizen or eligible to work in the US; temporary visas will not be issued. Enrolled in an undergraduate or graduate degree, or graduated Spring 2027 (copy of the 2027 advert).",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Search copy of the official page says summer 2027 applications are expected to open in early December 2026. Program 26 May to 30 July 2027. 2 Dec: official page loaded; the text showed no dates and no open application link. 3 Dec: applications opened 1 Dec, close 15 Dec 11:59 PM ET (04:59 UK on 16 Dec), per https://careerservices.fas.harvard.edu/jobs/nascar-nascar-next-internship-program/ . Includes Engineering - Mechanical. The official page text still shows no dates. One other board shows a later expiry of 10 Jan; use 15 Dec. 6 Dec: official page copy again shows no dates; its eligibility text matches (US citizen or eligible to work in the US, temporary visas not issued). 10 Dec: official page copy still shows no dates; eligibility unchanged. 12 Dec: official page now confirms applications are open through 15 Dec 2026 at 11:59 pm, with an Apply Here link; no visa sponsorship.",
    "series": "NASCAR",
    "country": "United States"
@@ -1549,7 +1549,7 @@
    "status": "Open",
    "location": "Banbury",
    "eligibility": "Titled as an undergraduate placement.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "On Prodrive's official industrial placements list 4 Dec; advert page itself not opened. No closing date shown. 6 Dec: still on the official vacancies list. 9 Dec: still on the official vacancies list.",
    "series": "Rally / endurance",
    "country": "UK"
@@ -1562,7 +1562,7 @@
    "status": "Open",
    "location": "Banbury",
    "eligibility": "Titled as an undergraduate placement.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "On Prodrive's official industrial placements list 4 Dec. No closing date shown. 6 Dec: still on the official vacancies list. 9 Dec: still on the official vacancies list.",
    "series": "Rally / endurance",
    "country": "UK"
@@ -1575,7 +1575,7 @@
    "status": "Open",
    "location": "Banbury",
    "eligibility": "Titled as an undergraduate placement.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Engineering support to race programmes. On Prodrive's official industrial placements list 4 Dec. No closing date shown. 6 Dec: still on the official vacancies list. 9 Dec: still on the official vacancies list.",
    "series": "Rally / endurance",
    "country": "UK"
@@ -1588,7 +1588,7 @@
    "status": "Open",
    "location": "Banbury",
    "eligibility": "Titled as an undergraduate placement.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "On Prodrive's official industrial placements list. No closing date shown. 6 Dec: official advert loads and shows Date Posted 26 Oct 2026 (earlier 19 Oct came from a search copy); ref MSEEUIP1026; placement for students currently studying an engineering degree; right-to-work question on the form. 9 Dec: still on the official vacancies list.",
    "series": "Rally / endurance",
    "country": "UK"
@@ -1601,7 +1601,7 @@
    "status": "Unconfirmed",
    "location": "Banbury",
    "eligibility": "Bachelor's or equivalent in Motorsport, Electronic Engineering or other relevant degree. No visa wording seen.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Official page loads with Apply Now, but posted 8 May 2026 and current vacancy list not checked. 5 Dec: not on https://careers.prodrive.com/vacancies (only a non-graduate Electrical Design Engineer is listed). 6 Dec: still not on the vacancies list. 9 Dec: still not on the vacancies list.",
    "series": "Rally / endurance",
    "country": "UK"
@@ -1612,7 +1612,7 @@
    "url": "https://www.prodrive.com/graduates/",
    "type": "Graduate scheme",
    "status": "Unconfirmed",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Page still advertises the September 2026 intake; nothing for 2027 yet. 6 Dec: Prodrive vacancies page shows no graduate roles. 9 Dec: vacancies page still shows no graduate roles.",
    "series": "Rally / endurance",
    "country": "UK"
@@ -1752,6 +1752,18 @@
    "note": "Job-board copy (Bright Network), page loaded. No closing date, posting date or start date shown; official advert not found. Wind tunnel and wind tunnel model design; degree in Mechanical, Aerospace or related."
   },
   {
+   "role": "Junior Model Maker (Nightshift)",
+   "team": "Red Bull Racing",
+   "url": "https://tracksidecareers.com/jobs/red-bull-racing/junior-model-maker-nightshift-071078",
+   "type": "Junior / early career",
+   "status": "Open",
+   "closes": "2026-12-15",
+   "exact": "2026-12-15T23:55:00.000Z",
+   "location": "Milton Keynes",
+   "checked": "2026-12-13",
+   "note": "Aerodynamics department, shift work (nights). Link is Trackside Careers, which links through to Red Bull's advert; full requirements and right-to-work wording not seen."
+  },
+  {
    "role": "Student Placements 2027 (Electronics, Controls)",
    "team": "Red Bull Racing",
    "url": "https://www.motorsportjobs.com/en/jobs/red-bull-racing-formula-one-team",
@@ -1885,8 +1897,20 @@
    "status": "Open",
    "location": "Grove",
    "eligibility": "Degree in Mathematics, Engineering or related; advert says it suits a recent graduate. No visa or right-to-work wording on the advert.",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "note": "Official advert live with Apply button on 8 Dec (ref R14518). Permanent, full time. No closing date or start date. Williams' site tags the job type as Experienced. Wants numerical analysis, linear algebra, nonlinear optimisation, optimal control and mechanical modelling; Modelica, C/C++, Python, Matlab, Julia a bonus. Posting date from https://jobs.formulacareers.com/jobs/atlassian-williams-f1-team-simulation-development-engineer-23q6662igiisx 9 Dec: still on the official job list (32 results, all tagged Experienced; no graduate or placement roles)."
+  },
+  {
+   "role": "Engineering Undergraduate Placements 2027",
+   "team": "Xtrac",
+   "type": "Placement / internship",
+   "status": "Unconfirmed",
+   "location": "Thatcham",
+   "start": "2027",
+   "checked": "2026-12-13",
+   "note": "Transmission supplier. Design Office or Advanced Engineering. Seen in a search snippet of an older job-board list only; no direct advert link, dates or eligibility. Source: https://www.glassdoor.com/Job/uk-motorsport-engineer-jobs-SRCH_IL.0,2_IN2_KO3,22.htm",
+   "series": "Motorsport (series not stated)",
+   "country": "UK"
   }
  ]
 }
