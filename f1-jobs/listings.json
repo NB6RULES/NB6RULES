@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-16T03:49:05.444Z",
+ "syncedAt": "2026-12-16T19:00:13.488Z",
  "listings": [
   {
    "role": "Graduate Design Engineer",
@@ -20,8 +20,8 @@
    "status": "Unconfirmed",
    "location": "Enstone",
    "start": "July 2027",
-   "checked": "2026-12-15",
-   "note": "15 Dec: not among the 16 roles on Trackside's BWT Alpine page (copy of Alpine's own careers site, checked about 15 hours before this run); none of them are student placements."
+   "checked": "2026-12-16",
+   "note": "15 Dec: not among the 16 roles on Trackside's BWT Alpine page (copy of Alpine's own careers site, checked about 15 hours before this run); none of them are student placements. 16 Dec: not among the 15 roles on Trackside's BWT Alpine page (checked about 3 hours before this run); none are student placements."
   },
   {
    "role": "Process Engineer Student Placement",
@@ -31,8 +31,8 @@
    "status": "Unconfirmed",
    "location": "Enstone",
    "start": "July 2027",
-   "checked": "2026-12-15",
-   "note": "15 Dec: not among the 16 roles on Trackside's BWT Alpine page (copy of Alpine's own careers site, checked about 15 hours before this run); none of them are student placements."
+   "checked": "2026-12-16",
+   "note": "15 Dec: not among the 16 roles on Trackside's BWT Alpine page (copy of Alpine's own careers site, checked about 15 hours before this run); none of them are student placements. 16 Dec: not among the 15 roles on Trackside's BWT Alpine page (checked about 3 hours before this run); none are student placements."
   },
   {
    "role": "Project Manager Student Placement",
@@ -43,8 +43,8 @@
    "location": "Enstone",
    "start": "July 2027",
    "eligibility": "UK right to work required.",
-   "checked": "2026-12-15",
-   "note": "15 Dec: not among the 16 roles on Trackside's BWT Alpine page (copy of Alpine's own careers site, checked about 15 hours before this run); none of them are student placements."
+   "checked": "2026-12-16",
+   "note": "15 Dec: not among the 16 roles on Trackside's BWT Alpine page (copy of Alpine's own careers site, checked about 15 hours before this run); none of them are student placements. 16 Dec: not among the 15 roles on Trackside's BWT Alpine page (checked about 3 hours before this run); none are student placements."
   },
   {
    "role": "Software Engineering Student Placement",
@@ -54,8 +54,8 @@
    "status": "Unconfirmed",
    "location": "Enstone",
    "start": "July 2027",
-   "checked": "2026-12-15",
-   "note": "15 Dec: not among the 16 roles on Trackside's BWT Alpine page (copy of Alpine's own careers site, checked about 15 hours before this run); none of them are student placements."
+   "checked": "2026-12-16",
+   "note": "15 Dec: not among the 16 roles on Trackside's BWT Alpine page (copy of Alpine's own careers site, checked about 15 hours before this run); none of them are student placements. 16 Dec: not among the 15 roles on Trackside's BWT Alpine page (checked about 3 hours before this run); none are student placements."
   },
   {
    "role": "Stage: automated geometry optimisation with CFD and AI",
@@ -202,8 +202,8 @@
    "type": "Placement / internship",
    "status": "Unconfirmed",
    "start": "July 2027",
-   "checked": "2026-12-15",
-   "note": "Seen in search results only; link is the vacancies list page, and the part of it that loaded did not show this role (same on 4 and 5 Dec). 15 Dec: AP Racing vacancies list (stored copy from 15 Dec 04:14 UTC) shows 4 vacancies, none are placements.",
+   "checked": "2026-12-16",
+   "note": "Seen in search results only; link is the vacancies list page, and the part of it that loaded did not show this role (same on 4 and 5 Dec). 15 Dec: AP Racing vacancies list (stored copy from 15 Dec 04:14 UTC) shows 4 vacancies, none are placements. 16 Dec: AP Racing vacancies page loaded; 4 vacancies shown, none are placements.",
    "series": "Motorsport (series not stated)",
    "country": "UK"
   },
@@ -214,8 +214,8 @@
    "type": "Placement / internship",
    "status": "Unconfirmed",
    "eligibility": "Undergraduates with at least two years completed, on track for 2:1. Legal right to work in the UK required.",
-   "checked": "2026-12-15",
-   "note": "Seen in search results only; advert page returned an error. 13-month placement. 4 and 5 Dec: not among the vacancies shown on the loaded part of the AP Racing list. 15 Dec: AP Racing vacancies list (stored copy from 15 Dec 04:14 UTC) shows 4 vacancies, none are placements.",
+   "checked": "2026-12-16",
+   "note": "Seen in search results only; advert page returned an error. 13-month placement. 4 and 5 Dec: not among the vacancies shown on the loaded part of the AP Racing list. 15 Dec: AP Racing vacancies list (stored copy from 15 Dec 04:14 UTC) shows 4 vacancies, none are placements. 16 Dec: AP Racing vacancies page loaded; 4 vacancies shown, none are placements.",
    "series": "Motorsport (series not stated)",
    "country": "UK"
   },
@@ -309,8 +309,32 @@
    "status": "Open",
    "location": "Neuburg an der Donau",
    "eligibility": "Tagged entry level by Trackside. Visa wording on the advert (as shown by Trackside): EU applicants need a valid ID card or passport; non-EU applicants need a residence permit and, if applicable, a work permit. Student-status requirements not read.",
-   "checked": "2026-12-15",
-   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Software and data (MGU-K data analysis and AI). Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside's copy of the official careers site was checked about 2 hours before this run.",
+   "checked": "2026-12-16",
+   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Software and data (MGU-K data analysis and AI). Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside's copy of the official careers site was checked about 2 hours before this run. 16 Dec: still on Trackside's early-careers list (live fetch), no closing date.",
+   "country": "Germany"
+  },
+  {
+   "role": "Intern Data Processing/Systems",
+   "team": "Audi",
+   "url": "https://tracksidecareers.com/jobs/audi-formula-racing/intern-data-processing-systems-52a9f2",
+   "type": "Placement / internship",
+   "status": "Open",
+   "location": "Neuburg an der Donau",
+   "eligibility": "Trackside marks this advert as stating visa info; wording not read. Student-status requirements not read.",
+   "checked": "2026-12-16",
+   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Software and data. Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside early-careers list loaded live on 16 Dec (opened 14 Dec).",
+   "country": "Germany"
+  },
+  {
+   "role": "Intern Data Science Transmission Development",
+   "team": "Audi",
+   "url": "https://tracksidecareers.com/jobs/audi-formula-racing/intern-data-science-transmission-development-a1dd6b",
+   "type": "Placement / internship",
+   "status": "Open",
+   "location": "Neuburg an der Donau",
+   "eligibility": "Trackside marks this advert as stating visa info; wording not read. Student-status requirements not read.",
+   "checked": "2026-12-16",
+   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Design and mechanical (transmission development, data science). Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside early-careers list loaded live on 16 Dec (opened 14 Dec).",
    "country": "Germany"
   },
   {
@@ -318,11 +342,11 @@
    "team": "Audi",
    "url": "https://tracksidecareers.com/jobs/audi-formula-racing/intern-systems-de926b",
    "type": "Placement / internship",
-   "status": "Open",
+   "status": "Unconfirmed",
    "location": "Neuburg an der Donau",
    "eligibility": "Tagged entry level by Trackside. Visa wording on the advert (as shown by Trackside): EU applicants need a valid ID card or passport; non-EU applicants need a residence permit and, if applicable, a work permit. Student-status requirements not read.",
-   "checked": "2026-12-15",
-   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Electronics and controls. Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside's copy of the official careers site was checked about 2 hours before this run.",
+   "checked": "2026-12-16",
+   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Electronics and controls. Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside's copy of the official careers site was checked about 2 hours before this run. 16 Dec: no longer on Trackside's early-careers list (9 Audi Neuburg internships shown, this one not among them), so status changed to Unconfirmed.",
    "country": "Germany"
   },
   {
@@ -333,8 +357,8 @@
    "status": "Open",
    "location": "Neuburg an der Donau",
    "eligibility": "Tagged entry level by Trackside. Visa wording on the advert (as shown by Trackside): EU applicants need a valid ID card or passport; non-EU applicants need a residence permit and, if applicable, a work permit. Student-status requirements not read.",
-   "checked": "2026-12-15",
-   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside's copy of the official careers site was checked about 1 hour before this run.",
+   "checked": "2026-12-16",
+   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside's copy of the official careers site was checked about 1 hour before this run. 16 Dec: still on Trackside's early-careers list (live fetch), no closing date.",
    "country": "Germany"
   },
   {
@@ -345,8 +369,56 @@
    "status": "Open",
    "location": "Neuburg an der Donau",
    "eligibility": "Tagged entry level by Trackside. Visa wording on the advert (as shown by Trackside): EU applicants need a valid ID card or passport; non-EU applicants need a residence permit and, if applicable, a work permit. Student-status requirements not read.",
-   "checked": "2026-12-15",
-   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Design and mechanical (MGU-K thermal modelling). Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside's copy of the official careers site was checked about 1 hour before this run.",
+   "checked": "2026-12-16",
+   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Design and mechanical (MGU-K thermal modelling). Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside's copy of the official careers site was checked about 1 hour before this run. 16 Dec: still on Trackside's early-careers list (live fetch), no closing date.",
+   "country": "Germany"
+  },
+  {
+   "role": "Praktikum IT Softwareentwicklung und DevOps (IT software development and DevOps)",
+   "team": "Audi",
+   "url": "https://tracksidecareers.com/jobs/audi-formula-racing/praktikum-it-softwareentwicklung-und-devops-d6a08d",
+   "type": "Placement / internship",
+   "status": "Open",
+   "location": "Neuburg an der Donau",
+   "eligibility": "Trackside marks this advert as stating visa info; wording not read. Student-status requirements not read.",
+   "checked": "2026-12-16",
+   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Software and data (IT, DevOps). Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside early-careers list loaded live on 16 Dec (opened 20 Nov).",
+   "country": "Germany"
+  },
+  {
+   "role": "Praktikum Power Unit Financial Regulations - Reporting und Compliance",
+   "team": "Audi",
+   "url": "https://tracksidecareers.com/jobs/audi-formula-racing/praktikum-power-unit-financial-regulations-reporting-und-e55d7d",
+   "type": "Placement / internship",
+   "status": "Open",
+   "location": "Neuburg an der Donau",
+   "eligibility": "Trackside marks this advert as stating visa info; wording not read. Student-status requirements not read.",
+   "checked": "2026-12-16",
+   "note": "Not an engineering role (financial regulations reporting and compliance). Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside early-careers list loaded live on 16 Dec (opened 5 Jun, so it may be long-running).",
+   "country": "Germany"
+  },
+  {
+   "role": "Praktikum Qualitätsmanagement (quality management)",
+   "team": "Audi",
+   "url": "https://tracksidecareers.com/jobs/audi-formula-racing/praktikum-qualitatsmanagement-34e498",
+   "type": "Placement / internship",
+   "status": "Open",
+   "location": "Neuburg an der Donau",
+   "eligibility": "Trackside marks this advert as stating visa info; wording not read. Student-status requirements not read.",
+   "checked": "2026-12-16",
+   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Quality and test. Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside early-careers list loaded live on 16 Dec (opened 7 Dec).",
+   "country": "Germany"
+  },
+  {
+   "role": "Praktikum Qualitätsmanagement/Werkstofftechnik (quality management / materials)",
+   "team": "Audi",
+   "url": "https://tracksidecareers.com/jobs/audi-formula-racing/praktikum-qualitatsmanagement-werkstofftechnik-2def38",
+   "type": "Placement / internship",
+   "status": "Open",
+   "location": "Neuburg an der Donau",
+   "eligibility": "Trackside marks this advert as stating visa info; wording not read. Student-status requirements not read.",
+   "checked": "2026-12-16",
+   "note": "Audi F1 power unit (Audi Formula Racing, Neuburg, Germany), so outside the UK. Quality and materials. Link is Trackside Careers, which links through to the official advert; official advert not opened. No closing date or start date shown. Trackside early-careers list loaded live on 16 Dec (opened 15 Dec).",
    "country": "Germany"
   },
   {
@@ -379,8 +451,8 @@
    "location": "Nuneaton",
    "start": "July 2027",
    "eligibility": "Undergraduate or Master's students required to take a placement as part of their course (advert also says open to undergraduates). Must have the right to live and work in the UK at the start and throughout; placement must be directly relevant to the course to comply with visa requirements. 2:1 or higher.",
-   "checked": "2026-12-15",
-   "note": "Deadline shown as Ongoing. 6 Dec: Gradcracker page (REF297725X) still shows deadline Ongoing, 12-month internship from July 2027, Nuneaton. 9 Dec: Gradcracker page copy (retrieval time not shown) shows the same. 15 Dec: Gradcracker page copy (retrieval time not shown) shows the same.",
+   "checked": "2026-12-16",
+   "note": "Deadline shown as Ongoing. 6 Dec: Gradcracker page (REF297725X) still shows deadline Ongoing, 12-month internship from July 2027, Nuneaton. 9 Dec: Gradcracker page copy (retrieval time not shown) shows the same. 15 Dec: Gradcracker page copy (retrieval time not shown) shows the same. 16 Dec: Gradcracker page copy (retrieval time not shown) shows the same.",
    "series": "Motorsport (series not stated)",
    "country": "UK"
   },
@@ -428,8 +500,8 @@
    "type": "Graduate role",
    "status": "Unconfirmed",
    "location": "Silverstone",
-   "checked": "2026-12-15",
-   "note": "Seen on a job-board copy marked '5 days ago' (crawl date not shown). Design Office, permanent, full time; graduate programme. Not among the first 10 of 13 roles on Cadillac's careers page on 9 Dec (page 2 not read). Closing, posting and start dates and eligibility not seen; official advert not found. 10 Dec: Cadillac careers page now shows 14 roles; page 1 (live) and page 2 (copy from 8 Dec) show no graduate roles. 15 Dec: Trackside's Cadillac page (copy of Cadillac's own careers site, checked about 2 hours before this run) lists 13 roles, none graduate or placement; the careers home page shows 14 open positions (only four listed)."
+   "checked": "2026-12-16",
+   "note": "Seen on a job-board copy marked '5 days ago' (crawl date not shown). Design Office, permanent, full time; graduate programme. Not among the first 10 of 13 roles on Cadillac's careers page on 9 Dec (page 2 not read). Closing, posting and start dates and eligibility not seen; official advert not found. 10 Dec: Cadillac careers page now shows 14 roles; page 1 (live) and page 2 (copy from 8 Dec) show no graduate roles. 15 Dec: Trackside's Cadillac page (copy of Cadillac's own careers site, checked about 2 hours before this run) lists 13 roles, none graduate or placement; the careers home page shows 14 open positions (only four listed). 16 Dec: Trackside's Cadillac page (checked about 2 hours before this run) again lists 13 roles, none graduate or placement; Cadillac's careers page shows 14 open positions and its first page (10 roles) has no graduate roles."
   },
   {
    "role": "Graduate Experimental Aerodynamicist",
@@ -501,8 +573,8 @@
    "status": "Unconfirmed",
    "location": "Cottenham",
    "eligibility": "Degree in Electronic, Electrical, Automotive, Motorsport, Mechanical Engineering or related. No right-to-work or visa wording seen.",
-   "checked": "2026-12-15",
-   "note": "Cosworth Electronics. Official advert page loads (copy, retrieval date not shown); no closing date, posting date or start date shown. Not among the vacancies shown on Cosworth's careers home page on 6 Dec (it listed Northampton roles only), so not confirmed live. Permanent, on-site. Customer-facing trackside and remote support for WEC, WRC, IndyCar, GT3 and Superformula teams: CAN, data acquisition, telemetry. Travel required. 15 Dec: still not among the vacancies on Cosworth's careers home page (9 Northampton roles shown; copy, retrieval date not shown).",
+   "checked": "2026-12-16",
+   "note": "Cosworth Electronics. Official advert page loads (copy, retrieval date not shown); no closing date, posting date or start date shown. Not among the vacancies shown on Cosworth's careers home page on 6 Dec (it listed Northampton roles only), so not confirmed live. Permanent, on-site. Customer-facing trackside and remote support for WEC, WRC, IndyCar, GT3 and Superformula teams: CAN, data acquisition, telemetry. Travel required. 15 Dec: still not among the vacancies on Cosworth's careers home page (9 Northampton roles shown; copy, retrieval date not shown). 16 Dec: still not among the 9 Northampton roles shown on Cosworth's careers home page; the page's location selector also lists Cottenham, which was not viewed.",
    "series": "Motorsport (series not stated)",
    "country": "UK"
   },
@@ -513,8 +585,8 @@
    "type": "Graduate role",
    "status": "Unconfirmed",
    "location": "Northampton",
-   "checked": "2026-12-15",
-   "note": "Job-board copy (TARGETjobs) seen in search results only; search metadata suggests it is several months old. No closing date, start date or eligibility seen. Design, simulation, test, manufacturing and project engineering on powertrain programmes; graduate training scheme. A separate 'Cosworth Graduate Programme 2027' is listed as not yet open on https://app.the-trackr.com/company/cosworth 15 Dec: not among the 9 Northampton roles on Cosworth's careers home page (copy, retrieval date not shown).",
+   "checked": "2026-12-16",
+   "note": "Job-board copy (TARGETjobs) seen in search results only; search metadata suggests it is several months old. No closing date, start date or eligibility seen. Design, simulation, test, manufacturing and project engineering on powertrain programmes; graduate training scheme. A separate 'Cosworth Graduate Programme 2027' is listed as not yet open on https://app.the-trackr.com/company/cosworth 15 Dec: not among the 9 Northampton roles on Cosworth's careers home page (copy, retrieval date not shown). 16 Dec: still not among the 9 Northampton roles on Cosworth's careers home page.",
    "series": "Motorsport (series not stated)",
    "country": "UK"
   },
@@ -526,8 +598,8 @@
    "status": "Open",
    "location": "Redhill, Surrey",
    "eligibility": "UK applicants only. Recent motorsport or automotive engineering graduate; BEng 2:1 and B+E licence desirable.",
-   "checked": "2026-12-14",
-   "note": "Apply buttons on the listing; no closing date shown. 30 Nov: still live, marked as a re-listed job. 6 Dec: page still live, still marked re-listed (VAC-5454).",
+   "checked": "2026-12-16",
+   "note": "Apply buttons on the listing; no closing date shown. 30 Nov: still live, marked as a re-listed job. 6 Dec: page still live, still marked re-listed (VAC-5454). 16 Dec: RaceStaff page loaded with Apply Now; still marked re-listed (VAC-5454); UK applicants only.",
    "series": "Motorsport (series not stated)",
    "country": "UK"
   },
@@ -622,8 +694,8 @@
    "location": "Concord, North Carolina",
    "start": "2027",
    "eligibility": "Engineering student (advert extract). Work authorisation wording not seen.",
-   "checked": "2026-12-15",
-   "note": "Cadillac F1 power unit programme. Trackside Careers (checked 6 Dec) shows it live and links to the GM Performance Power Units advert; no closing date. On-site in Concord, NC. US-based. 10 Dec: still on Trackside's early-careers list, no closing date. 11 Dec: still listed, no closing date. 15 Dec: still on Trackside's early-careers list, no closing date.",
+   "checked": "2026-12-16",
+   "note": "Cadillac F1 power unit programme. Trackside Careers (checked 6 Dec) shows it live and links to the GM Performance Power Units advert; no closing date. On-site in Concord, NC. US-based. 10 Dec: still on Trackside's early-careers list, no closing date. 11 Dec: still listed, no closing date. 15 Dec: still on Trackside's early-careers list, no closing date. 16 Dec: still on Trackside's early-careers list and GM Performance Power Units page (checked about 34 minutes before this run), no closing date.",
    "country": "United States"
   },
   {
@@ -633,8 +705,8 @@
    "type": "Placement / internship",
    "status": "Open",
    "location": "Concord, North Carolina",
-   "checked": "2026-12-15",
-   "note": "Cadillac F1 power unit programme (GM, Concord NC, US). Not a core engineering role (health and safety). Link is Trackside Careers, which links to the GM advert; no closing date shown; advert and eligibility (including US work authorisation) not opened. Seen on Trackside's early-careers list on 15 Dec.",
+   "checked": "2026-12-16",
+   "note": "Cadillac F1 power unit programme (GM, Concord NC, US). Not a core engineering role (health and safety). Link is Trackside Careers, which links to the GM advert; no closing date shown; advert and eligibility (including US work authorisation) not opened. Seen on Trackside's early-careers list on 15 Dec. 16 Dec: still on Trackside's early-careers list (checked about 34 minutes before this run).",
    "country": "United States"
   },
   {
@@ -644,8 +716,8 @@
    "type": "Graduate scheme",
    "status": "Open",
    "location": "Concord, North Carolina",
-   "checked": "2026-12-15",
-   "note": "Not an engineering role. Cadillac F1 power unit programme (GM, Concord NC, US). Trackside tags it as a graduate scheme. Link is Trackside Careers, which links to the GM advert; no closing date shown; advert and eligibility (including US work authorisation) not opened. Seen on Trackside's early-careers list on 15 Dec.",
+   "checked": "2026-12-16",
+   "note": "Not an engineering role. Cadillac F1 power unit programme (GM, Concord NC, US). Trackside tags it as a graduate scheme. Link is Trackside Careers, which links to the GM advert; no closing date shown; advert and eligibility (including US work authorisation) not opened. Seen on Trackside's early-careers list on 15 Dec. 16 Dec: still on Trackside's early-careers list (checked about 34 minutes before this run).",
    "country": "United States"
   },
   {
@@ -655,8 +727,8 @@
    "type": "Graduate scheme",
    "status": "Open",
    "location": "Concord, North Carolina",
-   "checked": "2026-12-15",
-   "note": "Not an engineering role. Cadillac F1 power unit programme (GM, Concord NC, US). Trackside tags it as a graduate scheme. Link is Trackside Careers, which links to the GM advert; no closing date shown; advert and eligibility (including US work authorisation) not opened. Seen on Trackside's early-careers list on 15 Dec.",
+   "checked": "2026-12-16",
+   "note": "Not an engineering role. Cadillac F1 power unit programme (GM, Concord NC, US). Trackside tags it as a graduate scheme. Link is Trackside Careers, which links to the GM advert; no closing date shown; advert and eligibility (including US work authorisation) not opened. Seen on Trackside's early-careers list on 15 Dec. 16 Dec: still on Trackside's early-careers list (checked about 34 minutes before this run).",
    "country": "United States"
   },
   {
@@ -673,10 +745,10 @@
    "role": "Electronics Test & Inspection Technician",
    "team": "Haas",
    "url": "https://www.racestaff.com/job/electronics-test-inspection-technician-5463",
-   "status": "Open",
+   "status": "Unconfirmed",
    "location": "Banbury",
-   "checked": "2026-12-15",
-   "note": "Technician role, not graduate-level. 6 Dec: still on the Haas UK careers page (BambooHR 949). 9 Dec: still on the page. 15 Dec: still listed on Trackside's TGR Haas page (copy of Haas's own careers site, checked about 30 minutes before this run; no closing date)."
+   "checked": "2026-12-16",
+   "note": "Technician role, not graduate-level. 6 Dec: still on the Haas UK careers page (BambooHR 949). 9 Dec: still on the page. 15 Dec: still listed on Trackside's TGR Haas page (copy of Haas's own careers site, checked about 30 minutes before this run; no closing date). 16 Dec: no longer on Trackside's TGR Haas page (11 roles, checked about 32 minutes before this run), so status changed to Unconfirmed."
   },
   {
    "role": "Junior Finance Business Partner",
@@ -685,8 +757,8 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Banbury",
-   "checked": "2026-12-15",
-   "note": "Not an engineering role. 6 Dec: not on the Haas UK careers page, so status changed to Unconfirmed. 9 Dec: still not on the page (8 jobs, all tagged Experienced). 15 Dec: still not on Trackside's TGR Haas page (12 roles across Banbury, Maranello and Kannapolis)."
+   "checked": "2026-12-16",
+   "note": "Not an engineering role. 6 Dec: not on the Haas UK careers page, so status changed to Unconfirmed. 9 Dec: still not on the page (8 jobs, all tagged Experienced). 15 Dec: still not on Trackside's TGR Haas page (12 roles across Banbury, Maranello and Kannapolis). 16 Dec: still not on Trackside's TGR Haas page (11 roles)."
   },
   {
    "role": "Junior Strategy Engineer",
@@ -695,8 +767,8 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Banbury",
-   "checked": "2026-12-15",
-   "note": "Seen on job-board copies only (JobLeads, on-site). Not on the Haas UK careers page on 6 Dec. Closing date, start date and eligibility not seen. Other Haas Banbury adverts say all employees need National Security Vetting clearance; not confirmed for this one. 9 Dec: still not on the Haas UK careers page. 15 Dec: still not on Trackside's TGR Haas page (12 roles)."
+   "checked": "2026-12-16",
+   "note": "Seen on job-board copies only (JobLeads, on-site). Not on the Haas UK careers page on 6 Dec. Closing date, start date and eligibility not seen. Other Haas Banbury adverts say all employees need National Security Vetting clearance; not confirmed for this one. 9 Dec: still not on the Haas UK careers page. 15 Dec: still not on Trackside's TGR Haas page (12 roles). 16 Dec: still not on Trackside's TGR Haas page (11 roles)."
   },
   {
    "role": "Design Engineering Intern (Spring/Summer 2027)",
@@ -770,9 +842,10 @@
    "url": "https://indianmotorsportsacademy.com/mega2026",
    "type": "Placement / internship",
    "status": "Unconfirmed",
+   "start": "Releasing April 2027 (stage dates TBD)",
    "eligibility": "Age 17+; engineering students, graduates and working professionals.",
-   "checked": "2026-11-29",
-   "note": "Training programme with internship (Indian F4, Indian Racing League), not a job. Seen in search results only; fees and dates not checked.",
+   "checked": "2026-12-16",
+   "note": "Training programme with internship (Indian F4, Indian Racing League), not a job. Seen in search results only; fees and dates not checked. 16 Dec: page loaded; it is now titled MEGA 2027 and says it releases in April 2027 (register interest only), stage dates TBD. Paid stages (Stage 1 early bird INR 5,999; Stage 2 INR 35,000); internship allocation is not guaranteed.",
    "series": "Indian motorsport",
    "country": "India"
   },
@@ -939,8 +1012,8 @@
    "type": "Junior / early career",
    "status": "Open",
    "location": "Dovenby, Cockermouth",
-   "checked": "2026-12-15",
-   "note": "Technician role, not a graduate engineering role. On M-Sport's own vacancies list (14 jobs; page copy from 14 Dec 18:35 UTC). Advert itself, closing date, start date and eligibility not opened. M-Sport's 2027/28 graduate programme closed 23 Oct; the list has no junior engineering roles.",
+   "checked": "2026-12-16",
+   "note": "Technician role, not a graduate engineering role. On M-Sport's own vacancies list (14 jobs; page copy from 14 Dec 18:35 UTC). Advert itself, closing date, start date and eligibility not opened. M-Sport's 2027/28 graduate programme closed 23 Oct; the list has no junior engineering roles. 16 Dec: still on M-Sport's vacancies list (14 jobs; page copy from 15 Dec 20:49 UTC); still no junior engineering roles.",
    "series": "Rally",
    "country": "UK"
   },
@@ -965,8 +1038,8 @@
    "status": "Open",
    "location": "Banbury",
    "eligibility": "Recent graduate or placement student; holding or studying for a relevant degree (mechanical, electrical, motorsport engineering, computer science, maths etc). No visa wording seen.",
-   "checked": "2026-12-15",
-   "note": "Full time. Apply button live on 3 Dec; no closing date or start date shown. Simulator running and development: Matlab/Simulink, C++/Python, wiring, vehicle dynamics. Some weekend work. 6 Dec: RaceStaff page (copy from 5 Dec 23:26 UTC) still live with Apply Now; ref VAC-5452. 9 Dec: RaceStaff student internship list loaded and still shows it (dated 19/11/2026). 11 Dec: still on the RaceStaff student internship list with Apply Now. 15 Dec: RaceStaff student internship list loaded and still shows it with Apply Now (it is the only role on that list).",
+   "checked": "2026-12-16",
+   "note": "Full time. Apply button live on 3 Dec; no closing date or start date shown. Simulator running and development: Matlab/Simulink, C++/Python, wiring, vehicle dynamics. Some weekend work. 6 Dec: RaceStaff page (copy from 5 Dec 23:26 UTC) still live with Apply Now; ref VAC-5452. 9 Dec: RaceStaff student internship list loaded and still shows it (dated 19/11/2026). 11 Dec: still on the RaceStaff student internship list with Apply Now. 15 Dec: RaceStaff student internship list loaded and still shows it with Apply Now (it is the only role on that list). 16 Dec: RaceStaff student internship list (stored copy from 15 Dec 07:39 UTC) still shows it with Apply Now; still the only role on the list.",
    "series": "Formula E",
    "country": "UK"
   },
@@ -1027,8 +1100,8 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Woking",
-   "checked": "2026-12-14",
-   "note": "Seen on a job board. 29 Nov to 5 Dec: not among the open positions on McLaren's careers page. 6 Dec: still not among the 13 jobs on the page copy. 9 Dec: still not among the 13 jobs. 10 Dec: still not among the 13 jobs. 11 Dec: still not among the 13 jobs."
+   "checked": "2026-12-16",
+   "note": "Seen on a job board. 29 Nov to 5 Dec: not among the open positions on McLaren's careers page. 6 Dec: still not among the 13 jobs on the page copy. 9 Dec: still not among the 13 jobs. 10 Dec: still not among the 13 jobs. 11 Dec: still not among the 13 jobs. 16 Dec: still not among the 13 jobs on the page copy."
   },
   {
    "role": "Engineering Graduate Programme 2027",
@@ -1061,8 +1134,8 @@
    "status": "Unconfirmed",
    "location": "Woking",
    "eligibility": "MSc, MEng or PhD in Aerodynamics, Engineering or equivalent, 2:1 or above. No visa wording seen.",
-   "checked": "2026-12-14",
-   "note": "Job-board copy, page loaded. Not among the 13 open positions on https://racingcareers.mclaren.com/ on 4 Dec or 5 Dec. No closing, posting or start date shown. 6 Dec: still not among the 13 jobs on the page copy. 9 Dec: still not among the 13 jobs. 10 Dec: still not among the 13 jobs."
+   "checked": "2026-12-16",
+   "note": "Job-board copy, page loaded. Not among the 13 open positions on https://racingcareers.mclaren.com/ on 4 Dec or 5 Dec. No closing, posting or start date shown. 6 Dec: still not among the 13 jobs on the page copy. 9 Dec: still not among the 13 jobs. 10 Dec: still not among the 13 jobs. 16 Dec: still not among the 13 jobs on the page copy."
   },
   {
    "role": "Junior Aerodynamics Design Engineer",
@@ -1072,8 +1145,8 @@
    "status": "Open",
    "location": "Woking",
    "eligibility": "Degree in Mechanical, Automotive or Aeronautical Engineering or a related discipline, or equivalent relevant experience; Formula Student experience beneficial (from a job-board copy of the advert). No visa wording seen.",
-   "checked": "2026-12-15",
-   "note": "Listed on the McLaren careers page; no closing date shown. The link is the careers home page, not a direct advert. 6 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 9 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 10 Dec: still listed (13 jobs; page copy, retrieval time not shown). 11 Dec: still listed (13 jobs; page copy, retrieval time not shown). 15 Dec: still listed on the page copy (13 jobs; retrieval time not shown, so whether it is still open is not confirmed). The advert page itself refused automated access. A Royal Aeronautical Society job-board copy (no dates) carries the full advert text."
+   "checked": "2026-12-16",
+   "note": "Listed on the McLaren careers page; no closing date shown. The link is the careers home page, not a direct advert. 6 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 9 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 10 Dec: still listed (13 jobs; page copy, retrieval time not shown). 11 Dec: still listed (13 jobs; page copy, retrieval time not shown). 15 Dec: still listed on the page copy (13 jobs; retrieval time not shown, so whether it is still open is not confirmed). The advert page itself refused automated access. A Royal Aeronautical Society job-board copy (no dates) carries the full advert text. 16 Dec: still listed on the page copy (13 jobs; retrieval time not shown, so whether it is still open is not confirmed)."
   },
   {
    "role": "Trainee Race Logistics Coordinator",
@@ -1082,8 +1155,8 @@
    "type": "Junior / early career",
    "status": "Open",
    "location": "Woking",
-   "checked": "2026-12-15",
-   "note": "Not an engineering role. Listed on McLaren careers page; link is the careers home page, not a direct advert. No closing date shown. 6 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 9 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 10 Dec: still listed (page copy, retrieval time not shown). 11 Dec: still listed (page copy, retrieval time not shown). 15 Dec: still listed on the page copy (retrieval time not shown)."
+   "checked": "2026-12-16",
+   "note": "Not an engineering role. Listed on McLaren careers page; link is the careers home page, not a direct advert. No closing date shown. 6 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 9 Dec: still listed on the page copy (13 jobs; retrieval time not shown). 10 Dec: still listed (page copy, retrieval time not shown). 11 Dec: still listed (page copy, retrieval time not shown). 15 Dec: still listed on the page copy (retrieval time not shown). 16 Dec: still listed on the page copy (13 jobs; retrieval time not shown, so whether it is still open is not confirmed)."
   },
   {
    "role": "Car Build Industrial Placement",
@@ -1094,8 +1167,8 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs at least one year of course left from the start date; right to work.",
-   "checked": "2026-12-15",
-   "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed. 11 Dec: still not listed. 15 Dec: still not listed (official list now 7 roles, 1 page)."
+   "checked": "2026-12-16",
+   "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed. 11 Dec: still not listed. 15 Dec: still not listed (official list now 7 roles, 1 page). 16 Dec: still not listed (official list now 6 roles, 1 page)."
   },
   {
    "role": "Commercial Strategy Industrial Placement",
@@ -1151,8 +1224,8 @@
    "status": "Unconfirmed",
    "location": "Brackley",
    "start": "Immediate joiners or 2027 finishers",
-   "checked": "2026-12-15",
-   "note": "On the team's graduate page, no closing date shown. The apply link on that page could not be opened to confirm it is live: https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=822&company=MBGPProd 2 Dec: not on the official vacancies list. 5 Dec: still not on either page of the list. 6 Dec: still not on the official vacancies list. 10 Dec: still not on the official vacancies list (8 roles). 11 Dec: still not on the official vacancies list (9 roles, 1 page, none graduate or placement). 15 Dec: still not on the official vacancies list (7 roles, 1 page, none graduate or placement)."
+   "checked": "2026-12-16",
+   "note": "On the team's graduate page, no closing date shown. The apply link on that page could not be opened to confirm it is live: https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=822&company=MBGPProd 2 Dec: not on the official vacancies list. 5 Dec: still not on either page of the list. 6 Dec: still not on the official vacancies list. 10 Dec: still not on the official vacancies list (8 roles). 11 Dec: still not on the official vacancies list (9 roles, 1 page, none graduate or placement). 15 Dec: still not on the official vacancies list (7 roles, 1 page, none graduate or placement). 16 Dec: still not on the official vacancies list (6 roles, 1 page, none graduate or placement)."
   },
   {
    "role": "Graduate Structural Analysis Engineer - Non F1",
@@ -1163,8 +1236,8 @@
    "location": "Brackley",
    "start": "Immediate joiners or 2027 finishers",
    "eligibility": "Right-to-work requirements apply; any visa sponsorship follows Home Office rules. Mechanical engineering degree, 2:1 or similar.",
-   "checked": "2026-12-15",
-   "note": "Non-F1 project work at the team. No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed. 15 Dec: still not listed (official list now 7 roles, 1 page)."
+   "checked": "2026-12-16",
+   "note": "Non-F1 project work at the team. No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed. 15 Dec: still not listed (official list now 7 roles, 1 page). 16 Dec: still not listed (official list now 6 roles, 1 page)."
   },
   {
    "role": "Graphic Design Industrial Placement",
@@ -1223,8 +1296,8 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs a year of study remaining after the placement; right to work.",
-   "checked": "2026-12-15",
-   "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed. 11 Dec: still not listed. 15 Dec: still not listed (official list now 7 roles, 1 page)."
+   "checked": "2026-12-16",
+   "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed. 11 Dec: still not listed. 15 Dec: still not listed (official list now 7 roles, 1 page). 16 Dec: still not listed (official list now 6 roles, 1 page)."
   },
   {
    "role": "Vehicle Performance Industrial Placements",
@@ -1235,8 +1308,8 @@
    "location": "Brackley",
    "start": "End of June 2027",
    "eligibility": "Needs at least one year of course left from the start date; UK right to work.",
-   "checked": "2026-12-15",
-   "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed. 15 Dec: still not listed (official list now 7 roles, 1 page)."
+   "checked": "2026-12-16",
+   "note": "No closing date shown. 29 Nov: not on either page of the official vacancies list. 2 Dec and 5 Dec: still not listed. 6 Dec: still not listed. 10 Dec: still not listed. 15 Dec: still not listed (official list now 7 roles, 1 page). 16 Dec: still not listed (official list now 6 roles, 1 page)."
   },
   {
    "role": "Accelerating Women in Engineering Programme",
@@ -1261,8 +1334,8 @@
    "location": "Brixworth",
    "start": "September 2027",
    "eligibility": "BEng in a relevant engineering degree, on track for 2:1 or above. No visa wording seen.",
-   "checked": "2026-12-15",
-   "note": "30 Nov: verified on https://www.gradcracker.com/hub/398/mercedes-amg-hpp/graduate-job/86868/automation-graduate (deadline 31 Dec, September 2027 start, £33,000, Job ID 498334). Assessment centre February 2027. Specialise in software, mechatronics or machine vision. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec)."
+   "checked": "2026-12-16",
+   "note": "30 Nov: verified on https://www.gradcracker.com/hub/398/mercedes-amg-hpp/graduate-job/86868/automation-graduate (deadline 31 Dec, September 2027 start, £33,000, Job ID 498334). Assessment centre February 2027. Specialise in software, mechatronics or machine vision. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 16 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec)."
   },
   {
    "role": "Build Systems Placement",
@@ -1273,8 +1346,8 @@
    "closes": "2027-02-05",
    "exact": "2027-02-05T08:00:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-15",
-   "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 08:00 UTC 5 Feb 2027). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside; Gradcracker copy shows Sep 2027 start, 12 months, £30,000, 2:1 expected, assessment centre March 2027. 11 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 08:00 UTC 5 Feb 2027)."
+   "checked": "2026-12-16",
+   "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 08:00 UTC 5 Feb 2027). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside; Gradcracker copy shows Sep 2027 start, 12 months, £30,000, 2:1 expected, assessment centre March 2027. 11 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 08:00 UTC 5 Feb 2027). 16 Dec: still listed on Trackside (closes 08:00 UTC 5 Feb 2027)."
   },
   {
    "role": "Electronics Engineering Placement 2027",
@@ -1307,8 +1380,8 @@
    "closes": "2026-12-31",
    "exact": "2026-12-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-15",
-   "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec)."
+   "checked": "2026-12-16",
+   "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 16 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec)."
   },
   {
    "role": "Facilities Engineering Placement",
@@ -1331,8 +1404,8 @@
    "closes": "2026-12-31",
    "exact": "2026-12-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-15",
-   "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec)."
+   "checked": "2026-12-16",
+   "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 16 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec)."
   },
   {
    "role": "Manufacturing Engineering Graduate",
@@ -1343,8 +1416,8 @@
    "closes": "2027-01-31",
    "exact": "2027-01-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-15",
-   "note": "£33,000. Link is Trackside Careers, which links to the official advert. Start date and eligibility not seen. Employer holds a UK sponsor licence (per Trackside); that does not mean this role is sponsored. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Jan 2027). 9 Dec: still listed on Trackside (closes 23:55 UTC 31 Jan 2027). 10 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 23:55 UTC 31 Jan 2027)."
+   "checked": "2026-12-16",
+   "note": "£33,000. Link is Trackside Careers, which links to the official advert. Start date and eligibility not seen. Employer holds a UK sponsor licence (per Trackside); that does not mean this role is sponsored. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Jan 2027). 9 Dec: still listed on Trackside (closes 23:55 UTC 31 Jan 2027). 10 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 23:55 UTC 31 Jan 2027). 16 Dec: still listed on Trackside (closes 23:55 UTC 31 Jan 2027)."
   },
   {
    "role": "Manufacturing Scheduling Placement",
@@ -1355,8 +1428,8 @@
    "closes": "2026-12-31",
    "exact": "2026-12-31T23:55:00.000Z",
    "location": "Brixworth",
-   "checked": "2026-12-15",
-   "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside. 11 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec)."
+   "checked": "2026-12-16",
+   "note": "Seen on Trackside's early-careers list; advert and eligibility not checked. 6 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 9 Dec: still listed on Trackside. 10 Dec: still listed on Trackside. 11 Dec: still listed on Trackside. 15 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec). 16 Dec: still listed on Trackside (closes 23:55 UTC 31 Dec)."
   },
   {
    "role": "Materials Engineering Placement 2027",
@@ -1421,8 +1494,8 @@
    "location": "Brixworth",
    "start": "August/September 2027",
    "eligibility": "2:1 or higher; Motorsport Engineering listed. Visa sponsorship not stated.",
-   "checked": "2026-12-15",
-   "note": "24-month scheme, £33,000. Closing time 08:00 on 31 Dec per https://tracksidecareers.com/early-careers . 6 Dec: still listed there. 9 Dec: still listed there. 10 Dec: still listed there. 11 Dec: still listed there. 15 Dec: still listed there (closes 08:00 UTC 31 Dec)."
+   "checked": "2026-12-16",
+   "note": "24-month scheme, £33,000. Closing time 08:00 on 31 Dec per https://tracksidecareers.com/early-careers . 6 Dec: still listed there. 9 Dec: still listed there. 10 Dec: still listed there. 11 Dec: still listed there. 15 Dec: still listed there (closes 08:00 UTC 31 Dec). 16 Dec: still listed there (closes 08:00 UTC 31 Dec)."
   },
   {
    "role": "Thermofluids Engineering Placement 2027",
@@ -1512,13 +1585,13 @@
    "team": "NASCAR",
    "url": "https://careers.nascar.com/nascar-internships/",
    "type": "Placement / internship",
-   "status": "Open",
+   "status": "Closed",
    "closes": "2026-12-15",
    "exact": "2026-12-16T04:59:00.000Z",
    "start": "26 May 2027",
    "eligibility": "US citizen or eligible to work in the US; temporary visas will not be issued. Enrolled in an undergraduate or graduate degree, or graduated Spring 2027 (copy of the 2027 advert).",
-   "checked": "2026-12-14",
-   "note": "Search copy of the official page says summer 2027 applications are expected to open in early December 2026. Program 26 May to 30 July 2027. 2 Dec: official page loaded; the text showed no dates and no open application link. 3 Dec: applications opened 1 Dec, close 15 Dec 11:59 PM ET (04:59 UK on 16 Dec), per https://careerservices.fas.harvard.edu/jobs/nascar-nascar-next-internship-program/ . Includes Engineering - Mechanical. The official page text still shows no dates. One other board shows a later expiry of 10 Jan; use 15 Dec. 6 Dec: official page copy again shows no dates; its eligibility text matches (US citizen or eligible to work in the US, temporary visas not issued). 10 Dec: official page copy still shows no dates; eligibility unchanged. 12 Dec: official page now confirms applications are open through 15 Dec 2026 at 11:59 pm, with an Apply Here link; no visa sponsorship.",
+   "checked": "2026-12-16",
+   "note": "Search copy of the official page says summer 2027 applications are expected to open in early December 2026. Program 26 May to 30 July 2027. 2 Dec: official page loaded; the text showed no dates and no open application link. 3 Dec: applications opened 1 Dec, close 15 Dec 11:59 PM ET (04:59 UK on 16 Dec), per https://careerservices.fas.harvard.edu/jobs/nascar-nascar-next-internship-program/ . Includes Engineering - Mechanical. The official page text still shows no dates. One other board shows a later expiry of 10 Jan; use 15 Dec. 6 Dec: official page copy again shows no dates; its eligibility text matches (US citizen or eligible to work in the US, temporary visas not issued). 10 Dec: official page copy still shows no dates; eligibility unchanged. 12 Dec: official page now confirms applications are open through 15 Dec 2026 at 11:59 pm, with an Apply Here link; no visa sponsorship. 16 Dec: closing time has passed (04:59 UK on 16 Dec), so status changed to Closed.",
    "series": "NASCAR",
    "country": "United States"
   },
@@ -1677,8 +1750,8 @@
    "status": "Open",
    "location": "Banbury",
    "eligibility": "Titled as an undergraduate placement.",
-   "checked": "2026-12-15",
-   "note": "On Prodrive's official industrial placements list 4 Dec; advert page itself not opened. No closing date shown. 6 Dec: still on the official vacancies list. 9 Dec: still on the official vacancies list. 15 Dec: still on the official vacancies list.",
+   "checked": "2026-12-16",
+   "note": "On Prodrive's official industrial placements list 4 Dec; advert page itself not opened. No closing date shown. 6 Dec: still on the official vacancies list. 9 Dec: still on the official vacancies list. 15 Dec: still on the official vacancies list. 16 Dec: still on the official vacancies list.",
    "series": "Rally / endurance",
    "country": "UK"
   },
@@ -1690,8 +1763,8 @@
    "status": "Open",
    "location": "Banbury",
    "eligibility": "Titled as an undergraduate placement.",
-   "checked": "2026-12-15",
-   "note": "On Prodrive's official industrial placements list 4 Dec. No closing date shown. 6 Dec: still on the official vacancies list. 9 Dec: still on the official vacancies list. 15 Dec: still on the official vacancies list.",
+   "checked": "2026-12-16",
+   "note": "On Prodrive's official industrial placements list 4 Dec. No closing date shown. 6 Dec: still on the official vacancies list. 9 Dec: still on the official vacancies list. 15 Dec: still on the official vacancies list. 16 Dec: still on the official vacancies list.",
    "series": "Rally / endurance",
    "country": "UK"
   },
@@ -1703,8 +1776,8 @@
    "status": "Open",
    "location": "Banbury",
    "eligibility": "Titled as an undergraduate placement.",
-   "checked": "2026-12-15",
-   "note": "Engineering support to race programmes. On Prodrive's official industrial placements list 4 Dec. No closing date shown. 6 Dec: still on the official vacancies list. 9 Dec: still on the official vacancies list. 15 Dec: still on the official vacancies list.",
+   "checked": "2026-12-16",
+   "note": "Engineering support to race programmes. On Prodrive's official industrial placements list 4 Dec. No closing date shown. 6 Dec: still on the official vacancies list. 9 Dec: still on the official vacancies list. 15 Dec: still on the official vacancies list. 16 Dec: still on the official vacancies list.",
    "series": "Rally / endurance",
    "country": "UK"
   },
@@ -1716,8 +1789,8 @@
    "status": "Open",
    "location": "Banbury",
    "eligibility": "Titled as an undergraduate placement.",
-   "checked": "2026-12-15",
-   "note": "On Prodrive's official industrial placements list. No closing date shown. 6 Dec: official advert loads and shows Date Posted 26 Oct 2026 (earlier 19 Oct came from a search copy); ref MSEEUIP1026; placement for students currently studying an engineering degree; right-to-work question on the form. 9 Dec: still on the official vacancies list. 15 Dec: still on the official vacancies list.",
+   "checked": "2026-12-16",
+   "note": "On Prodrive's official industrial placements list. No closing date shown. 6 Dec: official advert loads and shows Date Posted 26 Oct 2026 (earlier 19 Oct came from a search copy); ref MSEEUIP1026; placement for students currently studying an engineering degree; right-to-work question on the form. 9 Dec: still on the official vacancies list. 15 Dec: still on the official vacancies list. 16 Dec: still on the official vacancies list.",
    "series": "Rally / endurance",
    "country": "UK"
   },
@@ -1729,8 +1802,8 @@
    "status": "Unconfirmed",
    "location": "Banbury",
    "eligibility": "Bachelor's or equivalent in Motorsport, Electronic Engineering or other relevant degree. No visa wording seen.",
-   "checked": "2026-12-15",
-   "note": "Official page loads with Apply Now, but posted 8 May 2026 and current vacancy list not checked. 5 Dec: not on https://careers.prodrive.com/vacancies (only a non-graduate Electrical Design Engineer is listed). 6 Dec: still not on the vacancies list. 9 Dec: still not on the vacancies list. 15 Dec: still not on the vacancies list (a non-graduate Electrical Design Engineer is listed).",
+   "checked": "2026-12-16",
+   "note": "Official page loads with Apply Now, but posted 8 May 2026 and current vacancy list not checked. 5 Dec: not on https://careers.prodrive.com/vacancies (only a non-graduate Electrical Design Engineer is listed). 6 Dec: still not on the vacancies list. 9 Dec: still not on the vacancies list. 15 Dec: still not on the vacancies list (a non-graduate Electrical Design Engineer is listed). 16 Dec: still not on the vacancies list (a non-graduate Electrical Design Engineer is listed).",
    "series": "Rally / endurance",
    "country": "UK"
   },
@@ -1740,8 +1813,8 @@
    "url": "https://www.prodrive.com/graduates/",
    "type": "Graduate scheme",
    "status": "Unconfirmed",
-   "checked": "2026-12-15",
-   "note": "Page still advertises the September 2026 intake; nothing for 2027 yet. 6 Dec: Prodrive vacancies page shows no graduate roles. 9 Dec: vacancies page still shows no graduate roles. 15 Dec: vacancies page still shows no graduate roles (only the four 12-month industrial placements).",
+   "checked": "2026-12-16",
+   "note": "Page still advertises the September 2026 intake; nothing for 2027 yet. 6 Dec: Prodrive vacancies page shows no graduate roles. 9 Dec: vacancies page still shows no graduate roles. 15 Dec: vacancies page still shows no graduate roles (only the four 12-month industrial placements). 16 Dec: vacancies page still shows no graduate roles (only the four 12-month industrial placements).",
    "series": "Rally / endurance",
    "country": "UK"
   },
@@ -1776,8 +1849,8 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Milton Keynes",
-   "checked": "2026-12-15",
-   "note": "Manufacturing (CAM). Aimed at machinists stepping up into CAM, not graduates. Seen in search results only: a search snippet of Red Bull's jobs page lists a Junior CAM Programmer (undated); job boards show it with dates from 24 July. Official page would not render today, so not confirmed live; closing date and eligibility not seen. 15 Dec: not among the 8 roles on Trackside's Red Bull Ford Powertrains page (copy of the company's own careers site, checked about 30 minutes before this run)."
+   "checked": "2026-12-16",
+   "note": "Manufacturing (CAM). Aimed at machinists stepping up into CAM, not graduates. Seen in search results only: a search snippet of Red Bull's jobs page lists a Junior CAM Programmer (undated); job boards show it with dates from 24 July. Official page would not render today, so not confirmed live; closing date and eligibility not seen. 15 Dec: not among the 8 roles on Trackside's Red Bull Ford Powertrains page (copy of the company's own careers site, checked about 30 minutes before this run). 16 Dec: not among the 9 roles on Trackside's Red Bull Ford Powertrains page (checked about 32 minutes before this run)."
   },
   {
    "role": "Junior Engineer (Operational Excellence)",
@@ -1786,8 +1859,8 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Milton Keynes",
-   "checked": "2026-12-15",
-   "note": "Supply-chain improvement role in the Operational Excellence department. Seen in search results only: listed in a search snippet of Red Bull's jobs page (undated); one job board shows it posted 12 Aug, so it may be old. Official page would not render today; closing date and eligibility not seen. 15 Dec: not among the 8 roles on Trackside's Red Bull Ford Powertrains page (copy of the company's own careers site, checked about 30 minutes before this run)."
+   "checked": "2026-12-16",
+   "note": "Supply-chain improvement role in the Operational Excellence department. Seen in search results only: listed in a search snippet of Red Bull's jobs page (undated); one job board shows it posted 12 Aug, so it may be old. Official page would not render today; closing date and eligibility not seen. 15 Dec: not among the 8 roles on Trackside's Red Bull Ford Powertrains page (copy of the company's own careers site, checked about 30 minutes before this run). 16 Dec: not among the 9 roles on Trackside's Red Bull Ford Powertrains page (checked about 32 minutes before this run)."
   },
   {
    "role": "Red Bull Engineering Academy - Design & Analysis",
@@ -1836,8 +1909,8 @@
    "type": "Graduate scheme",
    "status": "Unconfirmed",
    "location": "Milton Keynes",
-   "checked": "2026-12-15",
-   "note": "Seen on an undated TARGETjobs copy and in a stored copy of Red Bull's jobs page that also lists 2025 roles, so it may be out of date. Chassis Manufacturing Engineering; a Level 7 postgraduate apprenticeship alongside the job. Closing, posting and start dates not seen; official advert not found. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run)."
+   "checked": "2026-12-16",
+   "note": "Seen on an undated TARGETjobs copy and in a stored copy of Red Bull's jobs page that also lists 2025 roles, so it may be out of date. Chassis Manufacturing Engineering; a Level 7 postgraduate apprenticeship alongside the job. Closing, posting and start dates not seen; official advert not found. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run). 16 Dec: not among the 9 roles on Trackside's Oracle Red Bull Racing page (checked about 32 minutes before this run)."
   },
   {
    "role": "Junior Aerodynamics Engineer",
@@ -1847,8 +1920,8 @@
    "status": "Unconfirmed",
    "location": "Milton Keynes",
    "eligibility": "Engineering degree specialising in aerodynamics or equivalent. No visa wording seen.",
-   "checked": "2026-12-15",
-   "note": "Job-board copy (JobLeads, retrieval date not shown); says graduate level and above, Milton Keynes factory and Bedford wind tunnel, wind tunnel and CFD programmes. Red Bull's own jobs page copy also lists a Junior Aerodynamics Engineer but is undated. Official advert not found; closing, posting and start dates not seen. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run)."
+   "checked": "2026-12-16",
+   "note": "Job-board copy (JobLeads, retrieval date not shown); says graduate level and above, Milton Keynes factory and Bedford wind tunnel, wind tunnel and CFD programmes. Red Bull's own jobs page copy also lists a Junior Aerodynamics Engineer but is undated. Official advert not found; closing, posting and start dates not seen. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run). 16 Dec: not among the 9 roles on Trackside's Oracle Red Bull Racing page (checked about 32 minutes before this run)."
   },
   {
    "role": "Junior Controls Engineer",
@@ -1857,8 +1930,8 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Milton Keynes",
-   "checked": "2026-12-15",
-   "note": "Seen in search results only (career.io listing showing 2 days ago); the page would not load, so no details, closing date or eligibility seen. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run)."
+   "checked": "2026-12-16",
+   "note": "Seen in search results only (career.io listing showing 2 days ago); the page would not load, so no details, closing date or eligibility seen. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run). 16 Dec: not among the 9 roles on Trackside's Oracle Red Bull Racing page (checked about 32 minutes before this run)."
   },
   {
    "role": "Junior Electrical Systems Engineer",
@@ -1867,20 +1940,20 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Milton Keynes",
-   "checked": "2026-12-15",
-   "note": "Link is a job-board list page. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run)."
+   "checked": "2026-12-16",
+   "note": "Link is a job-board list page. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run). 16 Dec: not among the 9 roles on Trackside's Oracle Red Bull Racing page (checked about 32 minutes before this run)."
   },
   {
    "role": "Junior Machinist",
    "team": "Red Bull Racing",
    "url": "https://tracksidecareers.com/jobs/red-bull-racing/junior-manual-machinist-chassis-53a6f7",
    "type": "Junior / early career",
-   "status": "Open",
+   "status": "Closed",
    "closes": "2026-12-15",
    "exact": "2026-12-16T00:00:00.000Z",
    "location": "Milton Keynes",
-   "checked": "2026-12-15",
-   "note": "Manufacturing role, not graduate-level. Link is Trackside Careers, which links through to Red Bull's advert. Closes 00:00 UTC 16 Dec (end of 15 Dec). Full requirements and right-to-work wording not seen. 15 Dec: still listed on Trackside's Oracle Red Bull Racing page (checked about 30 minutes before this run)."
+   "checked": "2026-12-16",
+   "note": "Manufacturing role, not graduate-level. Link is Trackside Careers, which links through to Red Bull's advert. Closes 00:00 UTC 16 Dec (end of 15 Dec). Full requirements and right-to-work wording not seen. 15 Dec: still listed on Trackside's Oracle Red Bull Racing page (checked about 30 minutes before this run). 16 Dec: no longer listed on Trackside's Oracle Red Bull Racing page (checked about 32 minutes before this run); closing time (00:00 UTC 16 Dec) has passed, so status changed to Closed."
   },
   {
    "role": "Junior Mechanical Design Engineer - Aerodynamics",
@@ -1889,20 +1962,20 @@
    "type": "Junior / early career",
    "status": "Unconfirmed",
    "location": "Milton Keynes",
-   "checked": "2026-12-15",
-   "note": "Job-board copy (Bright Network), page loaded. No closing date, posting date or start date shown; official advert not found. Wind tunnel and wind tunnel model design; degree in Mechanical, Aerospace or related. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run)."
+   "checked": "2026-12-16",
+   "note": "Job-board copy (Bright Network), page loaded. No closing date, posting date or start date shown; official advert not found. Wind tunnel and wind tunnel model design; degree in Mechanical, Aerospace or related. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run). 16 Dec: not among the 9 roles on Trackside's Oracle Red Bull Racing page (checked about 32 minutes before this run)."
   },
   {
    "role": "Junior Model Maker (Nightshift)",
    "team": "Red Bull Racing",
    "url": "https://tracksidecareers.com/jobs/red-bull-racing/junior-model-maker-nightshift-071078",
    "type": "Junior / early career",
-   "status": "Open",
+   "status": "Closed",
    "closes": "2026-12-15",
    "exact": "2026-12-15T23:55:00.000Z",
    "location": "Milton Keynes",
-   "checked": "2026-12-15",
-   "note": "Aerodynamics department, shift work (nights). Link is Trackside Careers, which links through to Red Bull's advert; full requirements and right-to-work wording not seen. 15 Dec: still listed on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run); closes 23:55 UTC tonight."
+   "checked": "2026-12-16",
+   "note": "Aerodynamics department, shift work (nights). Link is Trackside Careers, which links through to Red Bull's advert; full requirements and right-to-work wording not seen. 15 Dec: still listed on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run); closes 23:55 UTC tonight. 16 Dec: no longer listed on Trackside's Oracle Red Bull Racing page (9 roles, checked about 32 minutes before this run); closing time (23:55 UTC 15 Dec) has passed, so status changed to Closed."
   },
   {
    "role": "Student Placements 2027 (Electronics, Controls)",
@@ -1912,8 +1985,8 @@
    "status": "Unconfirmed",
    "location": "Milton Keynes",
    "start": "Summer 2027",
-   "checked": "2026-12-15",
-   "note": "Link is a job-board list page that may be out of date. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run); no placements listed there."
+   "checked": "2026-12-16",
+   "note": "Link is a job-board list page that may be out of date. 15 Dec: not among the 12 roles on Trackside's Oracle Red Bull Racing page (copy of Red Bull's own careers site, checked about 30 minutes before this run); no placements listed there. 16 Dec: still no placements among the 9 roles on that page (checked about 32 minutes before this run)."
   },
   {
    "role": "Stage: modelling and simulation",
@@ -2039,18 +2112,20 @@
    "status": "Open",
    "location": "Grove",
    "eligibility": "Degree in Mathematics, Engineering or related; advert says it suits a recent graduate. No visa or right-to-work wording on the advert.",
-   "checked": "2026-12-15",
-   "note": "Official advert live with Apply button on 8 Dec (ref R14518). Permanent, full time. No closing date or start date. Williams' site tags the job type as Experienced. Wants numerical analysis, linear algebra, nonlinear optimisation, optimal control and mechanical modelling; Modelica, C/C++, Python, Matlab, Julia a bonus. Posting date from https://jobs.formulacareers.com/jobs/atlassian-williams-f1-team-simulation-development-engineer-23q6662igiisx 9 Dec: still on the official job list (32 results, all tagged Experienced; no graduate or placement roles). 15 Dec: official advert page loads with Apply now (ref R14518); the official job list now shows 31 results, all tagged Experienced. Advert says the role suits a recent graduate or someone with experience."
+   "checked": "2026-12-16",
+   "note": "Official advert live with Apply button on 8 Dec (ref R14518). Permanent, full time. No closing date or start date. Williams' site tags the job type as Experienced. Wants numerical analysis, linear algebra, nonlinear optimisation, optimal control and mechanical modelling; Modelica, C/C++, Python, Matlab, Julia a bonus. Posting date from https://jobs.formulacareers.com/jobs/atlassian-williams-f1-team-simulation-development-engineer-23q6662igiisx 9 Dec: still on the official job list (32 results, all tagged Experienced; no graduate or placement roles). 15 Dec: official advert page loads with Apply now (ref R14518); the official job list now shows 31 results, all tagged Experienced. Advert says the role suits a recent graduate or someone with experience. 16 Dec: still on the official job list (29 results, all tagged Experienced; no graduate or placement roles)."
   },
   {
    "role": "Engineering Undergraduate Placements 2027",
    "team": "Xtrac",
+   "url": "https://www.brightnetwork.co.uk/graduate-jobs/xtrac/engineering-undergraduate-placements-thatcham-2027-amwo",
    "type": "Placement / internship",
    "status": "Unconfirmed",
    "location": "Thatcham",
-   "start": "2027",
-   "checked": "2026-12-13",
-   "note": "Transmission supplier. Design Office or Advanced Engineering. Seen in a search snippet of an older job-board list only; no direct advert link, dates or eligibility. Source: https://www.glassdoor.com/Job/uk-motorsport-engineer-jobs-SRCH_IL.0,2_IN2_KO3,22.htm",
+   "start": "August 2027",
+   "eligibility": "Undergraduate students (one-year placement). Right-to-work wording not seen.",
+   "checked": "2026-12-16",
+   "note": "Transmission supplier. Design Office or Advanced Engineering. Seen in a search snippet of an older job-board list only; no direct advert link, dates or eligibility. Source: https://www.glassdoor.com/Job/uk-motorsport-engineer-jobs-SRCH_IL.0,2_IN2_KO3,22.htm 16 Dec: advert copies found on Bright Network (linked) and TARGETjobs (https://targetjobs.co.uk/jobs/engineering-undergraduate-placements-2027-246953): one-year undergraduate placement as Trainee Design Engineer, Design Analyst, Mechatronics or R&D Engineer, starting August 2027, Thatcham. Seen in search results only; closing date and whether it is still open not confirmed.",
    "series": "Motorsport (series not stated)",
    "country": "UK"
   }
