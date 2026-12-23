@@ -4,7 +4,7 @@
 #   - downloads/installs only when someone chooses to (notify only)
 # Fully reversible:  powershell -ep bypass -f no_updates.ps1 -Undo
 # Defender and the firewall are NOT touched.
-param([switch]$Undo, [string]$Until = "2026-12-20")
+param([switch]$Undo, [string]$Until = "2027-01-20")
 
 # re-launch as administrator if needed (one UAC prompt)
 $admin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
