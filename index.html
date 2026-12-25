@@ -199,7 +199,6 @@
     <div class="buttons">
       <a class="btn primary" href="https://fabacademy.org/2026/labs/kochi/students/nadec-biju/">Fab Academy Portfolio</a>
       <a class="btn secondary" href="Nadec%20Biju%20Resume%20(Aug%2026).pdf" target="_blank" rel="noopener">Resume</a>
-      <a class="btn secondary" href="/launcher/">App Launcher</a>
     </div>
 
     <div class="socials" aria-label="Social profiles">
@@ -225,5 +224,15 @@
 
     <footer>nadecbiju.me</footer>
   </div>
+  <script>
+    // The App Launcher button returns on 25 January 2027 (UK time).
+    if (Date.now() >= Date.parse("2027-01-25T00:00:00Z")) {
+      const a = document.createElement("a");
+      a.className = "btn secondary";
+      a.href = "/launcher/";
+      a.textContent = "App Launcher";
+      document.querySelector(".buttons").append(a);
+    }
+  </script>
 </body>
 </html>
