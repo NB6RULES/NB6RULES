@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NB6 Launcher | Nadec Biju</title>
+<meta name="description" content="All of Nadec Biju's apps in one Windows window: updates, one-click open, rollback, and phone apps running on the PC.">
+<link rel="canonical" href="https://nadecbiju.me/launcher/">
+<link rel="icon" type="image/png" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nadecbiju.me/launcher/">
+<meta property="og:title" content="NB6 Launcher">
+<meta property="og:description" content="All my apps in one Windows window.">
+<meta property="og:image" content="https://nadecbiju.me/launcher/launcher.png">
+<style>
+  :root { --bg: #0d0f12; --card: #16191d; --accent: #e8442c; --text: #f2f2f2; --muted: #a4abb2; --line: rgba(255,255,255,0.1); }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 56px 24px 40px; background: var(--bg); color: var(--text);
+    font: 1rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main, footer { max-width: 860px; margin: 0 auto; }
+  h1 { font-size: 2.1rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 8px; }
+  .lead { color: var(--muted); font-size: 1.1rem; max-width: 36em; margin: 0 0 24px; }
+  .get { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { padding: 14px 22px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--text); text-decoration: none; font-weight: 600; }
+  .btn.primary { background: #d23a23; }
+  .btn:hover { opacity: 0.9; }
+  a { color: #ff8a76; }
+  a:focus-visible { outline: 2px solid #ff8a76; outline-offset: 3px; }
+  .small { color: var(--muted); font-size: 0.9rem; margin: 14px 0 32px; }
+  img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+  dl { margin: 32px 0 0; }
+  dl div { display: grid; grid-template-columns: 170px 1fr; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line); }
+  dt { font-weight: 600; }
+  dd { margin: 0; color: var(--muted); }
+  footer { margin-top: 40px; color: var(--muted); font-size: 0.85rem; }
+  @media (max-width: 600px) { body { padding-top: 36px; } dl div { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>NB6 Launcher</h1>
+  <p class="lead">All my apps in one Windows window. See what needs an update, open anything with one click, and run the phone apps on your PC.</p>
+  <div class="get">
+    <a class="btn primary" href="https://github.com/NB6RULES/NB6-Launcher/releases/latest/download/NB6-Launcher.exe">Download for Windows</a>
+    <a class="btn" href="https://github.com/NB6RULES/NB6-Launcher">Source on GitHub</a>
+  </div>
+  <p class="small">Windows 10 or 11, 64-bit. No installer. It isn't code-signed, so if Windows warns you, choose More info, then Run anyway.</p>
+  <img src="launcher.png" width="1830" height="1170" alt="The launcher, with sections for Windows, Android, iPhone and Web apps, and an Update button on the ones that are out of date">
+  <dl>
+    <div><dt>Updates</dt><dd>Compares what you have with the newest release of each app. Update one, or all of them.</dd></div>
+    <div><dt>Rollback</dt><dd>Go back to any published version of an app.</dd></div>
+    <div><dt>Android apps</dt><dd>Run in a private Android phone on your PC. Setup downloads 2.2 GB from Google and needs 16 GB free.</dd></div>
+    <div><dt>iPhone apps</dt><dd>Run in a virtual iPhone through <a href="https://github.com/atomsprout/vphone-windows">vphone-windows</a>, a separate program. Needs 16 GB of memory and about 75 GB free.</dd></div>
+    <div><dt>Links</dt><dd>Copy the .exe, .apk, .ipa and SideStore links for each app.</dd></div>
+    <div><dt>Its own updates</dt><dd>The launcher tells you when a new version is out, and installs it only when you say so.</dd></div>
+  </dl>
+</main>
+<footer><a href="/">nadecbiju.me</a></footer>
+</body>
+</html>
