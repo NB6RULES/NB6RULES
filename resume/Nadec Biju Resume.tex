@@ -1,0 +1,163 @@
+% Source for "Nadec Biju Resume.pdf" in the repo root (linked from index.html).
+% Build from the repo root: pdflatex "resume/Nadec Biju Resume.tex"
+% Also copy the PDF over "Nadec Biju Resume (Aug 26).pdf" so older shared links stay current.
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{enumitem,titlesec,needspace}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}\parindent=0pt\raggedbottom\raggedright
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{1pt}{\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\newlist{bl}{itemize}{1}
+\setlist[bl]{label=--,leftmargin=1em,labelwidth=0.6em,labelsep=0.4em,align=left,itemsep=1pt,parsep=0pt,topsep=2pt,partopsep=0pt}
+\newcommand{\role}[4]{\needspace{6\baselineskip}\vspace{5pt}\textbf{#1}\hfill #2\par{\footnotesize\itshape #3\hfill #4\par}}
+\newcommand{\proj}[1]{\needspace{4\baselineskip}\vspace{5pt}#1\par}
+\begin{document}
+\begin{center}{\Huge\scshape Nadec Biju}\\[3pt]
+\small MSc Motorsport Engineering, Oxford Brookes University $|$ Mechanical Engineering Graduate, CUSAT\\
++44 7547 692557 $|$ Oxford, UK $|$ \href{mailto:nadecbiju6@gmail.com}{nadecbiju6@gmail.com} $|$ \href{https://linkedin.com/in/nadec-biju}{linkedin.com/in/nadec-biju} $|$ \href{https://nadecbiju.me}{nadecbiju.me}\end{center}
+\section{Education}
+\role{Oxford Brookes University}{Sep 2026 -- Sep 2027}{MSc Motorsport Engineering}{Oxford, UK}
+\role{Cochin University of Science and Technology (CUSAT)}{2022 -- 2026}{Bachelor of Technology, Mechanical Engineering $|$ CGPA: 8.53}{Kochi, Kerala}
+\section{Fab Academy 2026 --- Super Fab Lab, Kochi}
+\role{Fab Academy Diploma --- Digital Fabrication}{Jan 2026 -- Jul 2026}{Global program run by the Fab Foundation; 20 weeks of hands-on fabrication and embedded systems}{Kochi, Kerala}
+\begin{bl}
+\item Completed 20 weeks of technical assignments spanning CAD, CNC machining, laser cutting, molding \& casting, PCB design/production, embedded programming, networking, and system integration.
+\item Final Project: \textbf{Smart Tool Cabinet} --- an RFID-based tool tracking system with solenoid-actuated drawer locks, NeoPixel status indicators, ATtiny1624 slave nodes, a XIAO ESP32-S3 master controller, and a Firebase/Flutter backend.
+\item Built interactive tools including a laser-kerf calculator, a 4-bar linkage calculator, and a computer-vision web tool (Urumi Vision) as part of weekly assignments.
+\item Portfolio: fabacademy.org/2026/labs/kochi/students/nadec-biju
+\end{bl}
+\section{Skills}
+\textbf{Technical Skills}: IPG CarMaker, Metal Fabrication, 3D Printing, SolidWorks, Autodesk Fusion 360, Carpentry\par\vspace{2pt}
+\textbf{Fab Academy Skills}: Electronics Design \& PCB Milling (KiCad), Embedded Programming (ATtiny, XIAO ESP32-S3/C6, Arduino), Circuit Simulation (Wokwi), Computer-Controlled Machining (CNC Routing/Milling), Laser Cutting, Molding \& Casting, Computer-Controlled Cutting, Networking \& IoT, RFID Systems, Firebase \& Flutter\par\vspace{2pt}
+\textbf{Soft Skills}: Project Management, Problem Solving, Communication
+\section{Experience}
+\role{Head of Engineering}{Sep 2026 -- Present}{Oxford Brookes Racing Autonomous (OBRA)}{Oxford, UK}
+\begin{bl}
+\item Lead engineering on an autonomous student race car, covering concept development, budgeting and team management.
+\item Hands-on with electronics, car build work and test days.
+\end{bl}
+\role{Product Development Intern -- Founding Team (3rd Member)}{Jan 2025 -- Aug 2025}{Pre6 Tech Pvt Ltd (AI startup by Amod Malviya, Founder of Udaan \& ex-CTO Flipkart, and Rishi Kedia)}{Bengaluru, Karnataka}
+\begin{bl}
+\item Assisted in the development of an AI-powered product in its early stage.
+\item Conducted testing, identified bugs, and suggested feature improvements to enhance product competitiveness.
+\item Collaborated with the founding team to refine user experience and ensure product-market alignment.
+\item Contributed to technical discussions on scaling, deployment, and product roadmap decisions.
+\end{bl}
+\role{Team Captain}{Apr 2025 -- Feb 2026}{Tarusa Motorsports}{Kochi, Kerala}
+\begin{bl}
+\item Led a 30+ member student team in designing and building Hydrogen Baja vehicles for national competitions.
+\item Oversaw CAD design, vehicle dynamics, powertrain integration, and manufacturing workflows.
+\item Coordinated sponsorships, budgeting, and technical reviews to ensure project delivery within deadlines.
+\item Mentored juniors in CAD, FEA, and design-for-manufacture practices.
+\end{bl}
+\role{Team Manager}{Apr 2024 -- Mar 2025}{Tarusa Motorsports}{Kochi, Kerala}
+\begin{bl}
+\item Led the team to AIR 7 -- Overall Ranking; AIR 1 -- Cost Award; AIR 1 -- Statics; AIR 2 -- Altair Simulation; AIR 3 -- Sales Award; AIR 4 -- Sustainability; AIR 5 -- Design.
+\end{bl}
+\role{Powertrain Subsystem Member}{Jan 2023 -- Mar 2024}{Tarusa Motorsports}{Kochi, Kerala}
+\begin{bl}
+\item Worked on the powertrain and manufacture of the buggy developed for the Hydrogen-BAJA competition conducted by SAE India (Team bagged AIR 1).
+\item Dealt with vehicle dynamic simulation using IPG CarMaker.
+\end{bl}
+\role{Trackside Intern, Indian F4 \& Indian Racing League 2025 Season}{Aug 2025 -- Dec 2025}{Indian Motorsports Academy -- MEGA (Motorsport Engineering Graduate Accelerator)}{Ernakulam, Kerala}
+\begin{bl}
+\item Selected as a trackside intern for Indian Formula 4 and Indian Racing League (IRL) championships under the MEGA program.
+\item Gained hands-on experience in race engineering, assisting with car setup, suspension tuning, tyre data collection, and garage operations.
+\item Worked with professional race engineers and mechanics to understand real-time decision-making during practice, qualifying, and races.
+\item Applied knowledge of vehicle dynamics, data logging, and pit operations to support teams across multiple race weekends.
+\item Strengthened technical and teamwork skills in a high-pressure motorsport environment at an FIA-certified single-seater series.
+\end{bl}
+\role{Observing Intern}{May 2024 -- Jun 2024}{Cochin Shipyard Limited}{Kochi, Kerala}
+\begin{bl}
+\item Completed an observational internship covering the full breadth of shipyard operations -- design, utilities \& maintenance, planning \& project management, inspection \& quality control, ship building, ship repair, business development, and safety \& training.
+\item Studied the interworking between departments to understand how a large-scale shipbuilding organization plans and executes projects end to end.
+\end{bl}
+\role{Vice Chairman}{Mar 2024 -- Apr 2025}{SAE CUSAT}{Kochi, Kerala}
+\begin{bl}
+\item Led the SAE CUSAT student committee for the academic year 2024--25.
+\item Managed flagship events including Inventiva, SAE INDIA Tier Events, and Cadable.
+\item Coordinated logistics, sponsorships, and technical sessions, ensuring smooth execution and high student participation.
+\end{bl}
+\role{Founder}{Jan 2025 -- Present}{Layer6 -- Printfarm and CAD Consultancy (Layer6.in)}{Ernakulam, Kerala}
+\begin{bl}
+\item Founded a CAD design and 3D printing services firm catering to customized prototyping, product design, and reverse engineering solutions.
+\item Delivered end-to-end services including CAD modeling, rapid prototyping, reverse engineering, and batch production using advanced 3D printing technologies.
+\item Developed an online platform for customers to submit CAD/STL files and order parts, enabling streamlined client interaction.
+\item Built industry collaborations to expand into manufacturing services for students, startups, and engineering projects.
+\end{bl}
+\role{Design Lead}{Sep 2023 -- Feb 2024}{Hermes CUSAT}{Ernakulam, Kerala}
+\begin{bl}
+\item Led the design and development of the Hermes-Cycle for the Bicycle Design Challenge conducted by SAE India Southern Division.
+\item Secured AIR 5 -- Overall Ranking and AIR 1 -- Best Design for innovative engineering and aesthetics.
+\end{bl}
+\role{Intern}{Dec 2023 -- Feb 2025}{TinkerHub}{Ernakulam, Kerala}
+\begin{bl}
+\item Managed the 3D printer and the maker-station.
+\item Was the resident Maker and mentored students regarding hardware-related projects.
+\item Handled the LinkedIn page of TinkerSpace.
+\item Conducted events such as Maker Thursday (hardware discussions) and Kutty Maker (intro to hardware projects for school kids).
+\end{bl}
+\role{Technical Head}{Apr 2024 -- Apr 2025}{MESAC (Mechanical Engineering Students Association CUSAT)}{Ernakulam, Kerala}
+\begin{bl}
+\item Managed the website of MESAC, including hosting and design.
+\item Member of the MESAC taskforce from Jan 2023.
+\end{bl}
+\role{Intern}{Nov 2023 -- Nov 2025}{CUSAT Fablab}{Kochi, Kerala}
+\begin{bl}
+\item Assigned to the development of a solid-state fan using piezoelectric crystals, exploring innovative alternatives to conventional cooling systems.
+\item Designed and tested CAD models to study airflow efficiency and structural behavior.
+\item Applied rapid prototyping methods (3D printing, CNC, laser cutting) to create and iterate proof-of-concept designs.
+\item Gained hands-on experience in digital fabrication, material characterization, and functional prototyping.
+\end{bl}
+\role{Co-Founder}{Aug 2023 -- Aug 2025}{SlumberTech}{Kochi, Kerala}
+\begin{bl}
+\item Co-founded the startup SlumberTech.
+\item Dealt with the ideation of the smart bed.
+\item Designed the CAD models and the cooling loops for temperature control.
+\item Created the control program for ESP32 which controls the bed temperature.
+\end{bl}
+\section{Projects}
+\proj{\textbf{6-DOF Robotic Arm with Quasi-Direct Drive Actuators} (Ongoing)}
+\begin{bl}
+\item Designed and built a fully 3D-printed robotic arm, integrating self-designed quasi-direct drive BLDC actuators with cycloidal gear drives for high torque density and precision.
+\item Entire actuator system is fully 3D printable, enabling low-cost and easily replicable robotics hardware.
+\item Planned application: development of a metal 3D printer using an FDM-style MIG welding deposition approach for additive manufacturing of metals.
+\end{bl}
+\proj{\textbf{Autonomous Self-Driving Car Prototype} (Ongoing)}
+\begin{bl}
+\item Developing a self-driving car system without LiDAR or radar, relying solely on computer vision and deep learning.
+\item Implementing perception and control stack using OpenCV, Python, and Keras, enabling lane detection, obstacle avoidance, and decision-making from camera input.
+\item Focused on creating a cost-effective approach to autonomy by avoiding expensive sensors and leveraging end-to-end AI models.
+\end{bl}
+\proj{\textbf{Turbojet Engine Prototype} -- CUSAT Final Year Project (Completed)}
+\begin{bl}
+\item Designed and built a working turbojet engine prototype using an automotive turbocharger as the compressor and turbine, completed as the B.Tech final year project at CUSAT.
+\item Completed detailed CAD modeling of the full system.
+\item Carried out manufacturing, assembly, and testing to a working final build.
+\end{bl}
+\proj{\textbf{Ouija Board -- CUSAT Techfest DISHNA}}
+\begin{bl}
+\item Designed the mechanical system and oversaw manufacturing of an interactive Ouija board.
+\item System used voice-to-text conversion and a chatbot to generate responses mapped to board coordinates.
+\item Supervised fabrication of casing, inner rails, motor mounts, and pulley systems.
+\end{bl}
+\proj{\textbf{3D Printing \& Digital Fabrication}}
+\begin{bl}
+\item Extensive hands-on experience with 3D printers: Ultimaker S5, Bambu Labs A1, Ender3, Ender3 S1 Pro, Ender3 V2 Neo.
+\item Expert in 3D printer maintenance, troubleshooting, and modifications.
+\item Converted FDM printers into 2D plotters and laser engravers through hardware/software tinkering.
+\item Experimented with diverse printing techniques to expand material and process expertise.
+\item Worked with vinyl cutters, repurposing them for unconventional uses such as automated writing on A4 sheets.
+\end{bl}
+\proj{\textbf{Hydrogen Fuel for IC Engines}}
+\begin{bl}
+\item Generated HHO gas (hydroxy gas) by electrolysis of water.
+\item Successfully blended hydrogen with petrol and tested in a 50cc IC engine (bush cutter engine).
+\end{bl}
+\section{Licenses \& Certifications}
+{\small \textbf{SOLIDWORKS Additive Manufacturing Associate} -- Dassault Syst\`emes, Issued Sep 2024 $\cdot$ Credential ID: C-J7MPYLHQZW\par\vspace{2pt}
+\textbf{SOLIDWORKS CAD Design Associate} -- Dassault Syst\`emes, Issued Sep 2024 $\cdot$ Credential ID: C-X4J6T3B52M\par\vspace{2pt}
+\textbf{SOLIDWORKS Electrical Design Associate} -- Dassault Syst\`emes, Issued Sep 2024 $\cdot$ Credential ID: C-7ZNBHKPMFY\par\vspace{2pt}
+\textbf{SOLIDWORKS Sustainability Associate} -- Dassault Syst\`emes, Issued Sep 2024 $\cdot$ Credential ID: C-K3AJ7RLUGQ\par\vspace{2pt}
+}\end{document}
